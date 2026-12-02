@@ -1,0 +1,462 @@
+\section{Finite homoclinic parameter sets and an exact shooting criterion}
+\label{gc-section}
+
+Fix $1<\alpha<\beta$ throughout this section, and put
+\[
+\delta=\beta-\alpha,\qquad h=A\delta,\qquad
+Y_S=\frac1{\alpha-1},\qquad Y_E=\frac1{\beta-1}.
+\]
+Thus the parameter $A$ in \eqref{factor} is always $h/\delta$; it is not
+being renamed without this conversion. Write
+\begin{equation}\label{gc-field}
+F_h=(AP,Q),\qquad
+P=(X-\alpha Y)(X-\beta Y),\qquad Q=Y(X-Y-1).
+\end{equation}
+The two positive equilibria are
+\[
+S=(1+Y_S,Y_S),\qquad E=(1+Y_E,Y_E).
+\]
+We shall use the thresholds
+\begin{equation}\label{gc-thresholds}
+h_-=(\sqrt\beta-\sqrt{\beta-1})^2,
+\qquad
+h_N=(\sqrt\beta+\sqrt{\beta-1})^2.
+\end{equation}
+Here $0<h_-<1<h_N$. The equilibrium $E$ is a focus precisely for
+$h\in(h_-,h_N)$; it is a source for $h>1$ and a sink for $h<1$.
+
+\begin{theorem}\label{gc-theorem}
+For every fixed $1<\alpha<\beta$, the set
+\[
+\mathcal H_{\alpha,\beta}
+=\{h>0:\ F_h\text{ has a positive saddle homoclinic orbit}\}
+\]
+is nonempty and finite, and it is contained in $(1,h_N)$.
+For each $h\in\mathcal H_{\alpha,\beta}$ the positive homoclinic
+trajectory is unique up to time translation.
+
+There is a real analytic function $\Delta:(h_-,h_N)\to\R$ whose zeros
+are exactly the positive homoclinic parameters in this interval. Every
+zero has finite order. On the source-focus interval $1<h<h_N$,
+\begin{equation}\label{gc-classification}
+\begin{array}{c|l}
+\Delta(h)>0 & \text{exactly one positive periodic orbit, attracting and hyperbolic},\\
+\Delta(h)=0 & \text{exactly one positive saddle loop and no positive periodic orbit},\\
+\Delta(h)<0 & \text{neither a positive periodic orbit nor a positive saddle loop}.
+\end{array}
+\end{equation}
+There is neither a positive periodic orbit nor a positive saddle loop
+when $h\le1$ or $h\ge h_N$.
+\end{theorem}
+
+The statements of this section supply the global shooting framework.
+Finiteness alone does not imply uniqueness or transversality.
+Section~\ref{gr-section} supplies the additional strict-sign argument
+and strengthens the finite nonempty set to one simple zero.
+
+\subsection{A strict lower bound from a fixed Dulac multiplier}
+\label{gc-dulac-subsection}
+
+Consider the positive smooth multiplier
+\[
+\mathcal D(X,Y)=X^{-2\beta/\delta}Y^{-1}
+\qquad (X,Y>0).
+\]
+Direct differentiation gives the identity
+\begin{equation}\label{gc-dulac-identity}
+\frac{\operatorname{div}(\mathcal D F_h)}{\mathcal D}
+=-\frac{2A\alpha}{\delta}
+  \frac{(X-\beta Y)^2}{X}+(h-1)Y.
+\end{equation}
+For $h\le1$ this is nonpositive everywhere and strictly negative on an
+open dense subset of the quadrant. Thus its area integral over any
+nonempty open Jordan domain in the quadrant is strictly negative.
+
+A periodic orbit bounds such a domain, and the flux of $\mathcal D F_h$
+through its boundary vanishes by tangency, contradicting Green's theorem.
+The same argument applies to a positive saddle loop. To justify the
+corner at the saddle, excise a disk of radius $r$ about $S$. The flux on
+the separatrix arcs remains zero. On the added circular boundary the
+multiplier is bounded and $F_h=O(r)$, so its flux is $O(r^2)$ and tends
+to zero. Letting $r\to0$ again contradicts the strictly negative area
+integral. Consequently
+\begin{equation}\label{gc-lower-bound}
+h>1
+\end{equation}
+is necessary for either a positive periodic orbit or a positive saddle
+loop. In the original parameter this is the strict bound $A>A_H=1/\delta$.
+
+\subsection{The branches used by a positive loop}
+\label{gc-loop-geometry-subsection}
+
+The unstable eigendirection at $S$ has a representative $(\rho,1)$,
+where $\rho$ is the positive root of
+\[
+\rho(\rho-1)=h(\alpha-\rho).
+\]
+It follows that $1<\rho<\alpha$. Therefore the northeast unstable
+branch enters
+\[
+\mathcal W=\{Y>Y_S,\ Y+1<X<\alpha Y\}.
+\]
+Both coordinate derivatives are positive in this wedge. On $X=Y+1$
+the derivative of $X-Y-1$ is positive, whereas on $X=\alpha Y$ the
+derivative of $X-\alpha Y$ is negative. Thus $\mathcal W$ is forward
+invariant, and the northeast unstable branch cannot return to $S$.
+Any positive saddle loop must use the southwest unstable branch.
+In particular there can be at most one such trajectory for any fixed $h$.
+
+We record further geometry needed for the global shooting construction.
+The closure of a nonconstant planar saddle homoclinic trajectory is a
+Jordan curve, consisting of the regular orbit and $S$. At a regular
+extremum of $Y$ on this curve,
+\begin{equation}\label{gc-Y-extremum}
+X=1+Y,\qquad
+\ddot Y=AY\bigl(1-(\alpha-1)Y\bigr)
+                 \bigl(1-(\beta-1)Y\bigr).
+\end{equation}
+A maximum greater than $Y_S$ would make the right-hand side positive,
+which is impossible. Since $S$ itself belongs to the curve,
+\begin{equation}\label{gc-loop-Y-bound}
+Y_{\max}=Y_S,
+\qquad Y<Y_S\quad\text{at every regular point of the loop}.
+\end{equation}
+Indeed a regular point attaining $Y_S$ would satisfy $X=1+Y_S$ and
+would be $S$. The stable eigendirection has components of opposite signs;
+\eqref{gc-loop-Y-bound} consequently excludes its northwest branch.
+The returning branch of a positive loop is the southeast stable branch.
+
+The minimum of $Y$ on a loop is regular. Equation
+\eqref{gc-Y-extremum}, together with $Y_{\min}<Y_S$, gives
+$0<Y_{\min}<Y_E$; equality to $Y_E$ would give the equilibrium $E$.
+Introduce the section
+\begin{equation}\label{gc-section-Sigma}
+\Sigma=\{(1+y,y):0<y<Y_E\},\qquad H(X,Y)=X-Y-1.
+\end{equation}
+On $\Sigma$ one has $Q=0$, $P>0$, and
+\begin{equation}\label{gc-transverse-Sigma}
+\dot H=AP>0.
+\end{equation}
+Every positive loop therefore meets $\Sigma$, and all its intersections
+have the same oriented crossing sign. Extend $\Sigma$ as the ray from
+$E$ in direction $(-1,-1)$; the remainder of this ray outside the
+positive quadrant cannot intersect the loop. The intersection formula
+for the winding number of a Jordan curve shows simultaneously that
+$E$ is inside the loop and that the loop crosses $\Sigma$ exactly once.
+
+\subsection{The strict upper bound}
+\label{gc-upper-bound-subsection}
+
+We use an elementary obstruction that applies to both periodic curves
+and saddle loops. Suppose a quadratic field has an equilibrium $E$
+with a real eigenvector $e$. Translate $E$ to the origin, write the field
+as $Jz+F_2(z)$ with $F_2$ homogeneous quadratic, and let $n$ be normal
+to $e$. On the full line $z=te$,
+\begin{equation}\label{gc-eigenline}
+n\cdot F_h(te)=t^2 n\cdot F_2(e).
+\end{equation}
+If the coefficient is nonzero, every intersection with the line has
+the same normal orientation. A saddle cannot lie on this line, because
+the field vanishes at a saddle. Hence a periodic curve or a saddle loop
+enclosing $E$ would have only regular crossings of the same orientation,
+which is impossible for a closed Jordan curve enclosing a point of the
+line. If the coefficient vanishes, the line is invariant. It cannot meet
+a regular point of the closed trajectory by uniqueness. Even if the
+saddle lies on the invariant line, a line through the interior point
+$E$ must meet the Jordan boundary at a second, regular point. This is
+again impossible. Thus neither type of enclosing curve is possible.
+
+Every positive periodic orbit encloses $E$ and excludes $S$, by the
+index formula: their indices are $+1$ and $-1$, respectively, and these
+are the only equilibria in the open quadrant. Positive loops enclose
+$E$ by the preceding subsection. At $E$,
+\[
+\operatorname{tr}J(E)=\frac{h-1}{\beta-1},\qquad
+\det J(E)=\frac{h}{\beta-1}.
+\]
+Its eigenvalue discriminant has the sign of
+\[
+(h-1)^2-4h(\beta-1).
+\]
+This is nonnegative for $h\ge h_N$, including the repeated-eigenvalue
+endpoint. The real-eigenline obstruction therefore excludes positive
+cycles and loops for $h\ge h_N$. Combined with
+\eqref{gc-lower-bound}, this gives the strict necessary bounds
+\begin{equation}\label{gc-strict-range}
+1<h<h_N,
+\qquad
+\frac1\delta<A<\frac{h_N}{\delta}.
+\end{equation}
+
+\subsection{Finite first hits on the entire focus interval}
+\label{gc-first-hits-subsection}
+
+The analytic construction below is made on $(h_-,h_N)$, which contains
+$h=1$ as an interior point. The focus hypothesis matters: for a source
+node, the southeast stable branch followed backwards could tend to $E$
+instead of meeting $\Sigma$.
+
+\paragraph{The southwest unstable branch, in forward time.}
+It initially enters
+\[
+\mathcal R_1=
+\{0<Y<Y_S,\ \alpha Y<X<\beta Y,\ X<Y+1\}.
+\]
+In $\mathcal R_1$ both $X$ and $Y$ strictly decrease. The portions of
+$X=\alpha Y$ and $X=Y+1$ bounding this region point inward, so its only
+possible finite exit is through $X=\beta Y$ below $E$. If no exit
+occurred, the two bounded monotone coordinates would converge to an
+equilibrium in the closure. Strict decrease excludes $S$. The focus
+$E$ is excluded because, after a real linear change of coordinates,
+the angular velocity near a focus is bounded away from zero; a
+nonstationary orbit cannot approach it while remaining in a fixed
+sector with both coordinates monotone. The origin is also excluded.
+Indeed, for $z=X/Y\in[\alpha,\beta]$,
+\[
+\dot z=z+Y\bigl[A(z-\alpha)(z-\beta)-z(z-1)\bigr].
+\]
+For sufficiently small $Y$ the right-hand side exceeds $\alpha/2$,
+contradicting continued residence in the bounded $z$ interval while
+approaching the origin. The exit through the lower $\beta$ ray therefore
+occurs in finite time.
+
+The branch then enters
+\[
+\mathcal R_2=\{X>\beta Y,\ X<Y+1\}.
+\]
+Here $X$ increases and $Y$ decreases, with $0<Y<Y_E$. The vector field
+cannot cross back through the $\beta$ ray. Failure to reach $\Sigma$
+would give an equilibrium limit of the bounded monotone coordinates.
+The origin is excluded by $X\ge X_{\mathrm{entry}}>0$, and $E$ is
+excluded by $Y\le Y_{\mathrm{entry}}<Y_E$. There is no other equilibrium
+in the closure. Thus the branch reaches $\Sigma$ in finite time, and
+the hit is transverse by \eqref{gc-transverse-Sigma}.
+
+\paragraph{The southeast stable branch, in reversed time.}
+It initially enters
+\[
+\mathcal R_3=
+\{Y<Y_S,\ \alpha Y<X<\beta Y,\ X>Y+1\}.
+\]
+In reversed time $X$ increases and $Y$ decreases. In particular
+$X\ge X_S>X_E$. Since $X<\beta Y$, both coordinates remain bounded
+and $Y\ge X_S/\beta>0$ until exit. The $Y$-nullcline boundary points
+inward in reversed time. No equilibrium limit is possible: $E$ has
+$X_E<X_S$, and strict monotonicity excludes $S$. The branch consequently
+exits in finite time through the $\beta$ ray above $E$.
+
+It then enters
+\[
+\mathcal R_4=\{X>\beta Y,\ X>Y+1\}.
+\]
+In reversed time both coordinates decrease, and $X>1$. The $\beta$-ray
+boundary points inward in reversed time. If the branch never reached
+$\Sigma$, bounded monotonicity would give an equilibrium limit.
+The only possibility is $E$: the origin is excluded by $X>1$, and
+$S$ by $Y\le Y_{\mathrm{entry}}<Y_S$. A focus cannot be approached
+within this fixed sector with both coordinates monotone. Hence the
+reversed branch also reaches $\Sigma$ in finite time and transversely.
+
+These arguments use the nonreal eigenvalues of $E$, not its stability.
+They therefore apply throughout $(h_-,h_N)$, including $h=1$.
+
+\subsection{Analyticity and the exact zero condition}
+\label{gc-analytic-subsection}
+
+Let $\eta_u(h)$ be the $Y$ coordinate of the first hit of $\Sigma$
+by the forward southwest unstable branch. Let $\eta_s(h)$ be the
+corresponding coordinate for the backwards southeast stable branch.
+Define
+\begin{equation}\label{gc-Delta}
+\Delta(h)=\eta_u(h)-\eta_s(h),\qquad h\in(h_-,h_N).
+\end{equation}
+To verify analyticity, choose small local transverse sections near $S$
+for its two distinguished branches. Their local intersection points
+depend analytically on $h$, since $S$ is an analytic hyperbolic saddle
+family. Analytic dependence of the flow and the finite transverse hits
+proved above then gives real analytic first-hit coordinates near each
+parameter. Uniqueness of the distinguished branches and first hits
+patches these local functions into analytic functions on the whole
+focus interval.
+
+If $\Delta(h)=0$, the two branches meet at a regular section point;
+uniqueness joins them into a positive homoclinic trajectory. Conversely,
+every positive saddle loop uses these branches and has exactly one
+$\Sigma$ intersection. Therefore
+\begin{equation}\label{gc-zero-equivalence}
+\Delta(h)=0
+\quad\Longleftrightarrow\quad
+F_h\text{ has a positive saddle loop}.
+\end{equation}
+In particular $\Delta(1)\ne0$, by \eqref{gc-dulac-identity}.
+Thus $\Delta$ is not identically zero and its zeros are isolated and
+of finite order.
+
+\subsection{Compactness and exclusion of endpoint accumulation}
+\label{gc-finiteness-subsection}
+
+For a positive loop, \eqref{gc-loop-Y-bound} gives $Y\le Y_S$.
+At an extremum of $X$ one has $X=\alpha Y$ or $X=\beta Y$, unless
+the extremum is $S$ itself. In all cases,
+\begin{equation}\label{gc-uniform-upper}
+Y\le Y_S,\qquad X\le\beta Y_S.
+\end{equation}
+On every compact positive parameter interval the loops also remain
+uniformly separated from the axes. Otherwise a sequence of minima
+$Y_{\min,n}$ would tend to zero. The corresponding points
+$(1+Y_{\min,n},Y_{\min,n})$ tend to $(1,0)$. After passing to a
+subsequence, $A_n\to\bar A>0$. The limiting trajectory from $(1,0)$ is
+\[
+Y(t)=0,\qquad X(t)=\frac1{1-\bar A t}.
+\]
+At a finite time before its blow-up it exceeds $\beta Y_S+1$.
+Continuous dependence would force the approximating loop trajectories
+to exceed the upper bound in \eqref{gc-uniform-upper}, a contradiction.
+Thus $Y_{\min}$ has a uniform positive lower bound. At the minimum
+of $X$, including the possibility that it is $S$,
+\[
+X_{\min}\ge\alpha Y_{\min}.
+\]
+The loops consequently lie in a common compact subset of the open
+quadrant on each compact positive parameter interval.
+
+There can be no accumulation of homoclinic parameters at $h=1$:
+$\Delta$ is analytic in a neighborhood of $1$ and $\Delta(1)\ne0$.
+To exclude accumulation at $h_N$, we use finite first hits directly.
+Suppose loops existed at $h_n\to h_N$. At $h_N$, $E$ is a hyperbolic
+source node, possibly with repeated eigenvalues. Choose a small quadratic
+Lyapunov ellipse about $E$, disjoint from $S$, on whose boundary the flow
+is strictly outward. The same fixed ellipse has strictly outward flow
+for all parameters sufficiently close to $h_N$. A loop based at the
+outside saddle cannot enter and leave this ellipse, so all the loops
+avoid its interior. Together with the preceding compactness, they lie
+in a fixed compact set $K$ away from the axes and from $E$.
+
+Choose the local southwest unstable and southeast stable branch points
+near $S$ as in the analyticity proof. They converge as $h_n\to h_N$.
+For every finite time, the forward trajectory from the limiting unstable
+point and the backwards trajectory from the limiting stable point stay
+in $K$, by continuous dependence from the homoclinic trajectories.
+Repeat the four-region proof of finite first hits at the limiting
+parameter. The only uses of the focus hypothesis there were to exclude
+an equilibrium limit at $E$ in $\mathcal R_1$ or $\mathcal R_4$.
+Such a limit is now excluded by the fixed positive distance of $K$
+from $E$. The origin is excluded by compact containment in the open
+quadrant. All other monotonicity arguments are unchanged. Both limiting
+branches therefore reach $\Sigma$ in finite time, transversely.
+
+Finite transverse hits depend continuously on parameter. Their
+coordinates coincide for each $h_n$, so they coincide at $h_N$.
+This would give a positive loop at $h_N$, contradicting the
+real-eigenline obstruction. Endpoint accumulation is impossible.
+All the zeros of $\Delta$ relevant to positive loops therefore lie in
+a compact subinterval of $(1,h_N)$. A nonzero real analytic function
+has only finitely many zeros in such a compact interval. Nonemptiness
+follows from Theorem~\ref{main}. This proves the finiteness and
+trajectory-uniqueness assertions of Theorem~\ref{gc-theorem}.
+
+\subsection{Classification by the sign of the displacement}
+\label{gc-sign-subsection}
+
+We now assume $1<h<h_N$, so $E$ is a source focus. The invariant-line
+theorem \cite{ZK,GG23} gives at most one limit cycle and guarantees
+hyperbolicity of any existing one. In this parameter range every
+positive periodic orbit is isolated: a period annulus inside a curve
+enclosing only $E$ would need an inner center or a separatrix graphic,
+whereas $E$ is a source and there is no saddle inside the curve.
+
+Every positive limit cycle in this range is attracting. If a hyperbolic
+cycle were repelling, a sufficiently small strictly outward-flow
+ellipse about $E$ and a closed curve just inside that repelling cycle
+would bound a compact positively invariant annulus without equilibria.
+The Poincar\'e--Bendixson theorem would produce a second limit cycle,
+contradicting the invariant-line uniqueness theorem.
+
+For $\Delta(h)\ne0$, put
+\[
+U=(1+\eta_u,\eta_u),\qquad V=(1+\eta_s,\eta_s).
+\]
+Construct the closed curve $C_h$ by following the unstable branch from
+$S$ to $U$, the straight segment $[U,V]\subset\Sigma$, and the stable
+branch from $V$ to $S$ in forward time. The first trajectory arc has
+$H<0$ and the second has $H>0$, except at their endpoints. Neither arc
+meets the connector before its defining first hit; each is embedded,
+and the two arcs cannot intersect. Thus $C_h$ is a Jordan curve.
+At $S$ its interior is the lower sector between the southwest unstable
+and southeast stable directions, so the stated traversal is
+counterclockwise. The part of $H=0$ with
+$\max\{\eta_u,\eta_s\}<Y<Y_S$ lies inside it. In particular $E$ is
+inside the bounded domain $D_h$ enclosed by $C_h$.
+
+Along the connector, $Q=0$, $AP>0$, and $V-U=-\Delta(h)(1,1)$.
+Consequently
+\begin{equation}\label{gc-connector-sign}
+\det(V-U,F_h)=\Delta(h)AP.
+\end{equation}
+For the counterclockwise boundary, the interior is on the left.
+Thus the flow points strictly inward along the connector when
+$\Delta>0$, and strictly outward when $\Delta<0$. It is tangent on
+the other two boundary arcs. Their invariant local saddle sector at
+$S$ introduces no boundary crossing.
+
+\paragraph{The case $\Delta>0$.}
+The domain $D_h$ is positively invariant. Remove a small strictly
+outward-flow ellipse about the source $E$. The remaining annulus is
+compact and positively invariant and has no equilibrium in its
+interior. Choose an interior point outside the one-dimensional stable
+manifold of $S$. Its omega-limit cannot be the singleton $S$.
+A nontrivial planar limit graphic whose only equilibrium is $S$ would
+contain a homoclinic orbit, excluded by
+\eqref{gc-zero-equivalence} and $\Delta\ne0$.
+The Poincar\'e--Bendixson theorem therefore supplies a periodic orbit.
+It is the unique attracting hyperbolic cycle.
+
+\paragraph{The case $\Delta<0$.}
+Suppose a positive periodic orbit $L$ existed. It cannot intersect
+either trajectory arc of $C_h$, by uniqueness. Every crossing of its
+connector would exit $D_h$, by \eqref{gc-connector-sign}; a closed
+trajectory could not then re-enter $D_h$ anywhere. Hence $L$ and $C_h$
+are disjoint. They both enclose $E$, so they are nested. The curve $L$
+cannot surround $C_h$, since that would place $S$ inside a periodic
+orbit, contrary to its index. Thus $L$ lies inside $D_h$.
+
+The cycle $L$ is attracting and hyperbolic, as shown above. Choose a
+nearby closed curve just outside $L$ with strictly inward flow toward
+$L$. The annulus between this curve and $C_h$ has forward flow out
+through both boundary components, and hence is positively invariant
+for the reversed flow. Its interior contains no equilibria. Choose an
+interior point outside the original unstable manifold of $S$, which
+is the stable manifold for the reversed flow. Its reversed omega-limit
+is not the singleton $S$. A nontrivial graphic would again require a
+homoclinic orbit, forbidden by $\Delta\ne0$. Poincar\'e--Bendixson for
+the reversed flow now forces another periodic orbit in the annulus.
+It is distinct from $L$, contradicting invariant-line uniqueness.
+There is consequently no positive periodic orbit when $\Delta<0$.
+
+\paragraph{The case $\Delta=0$.}
+Equation~\eqref{gc-zero-equivalence} supplies the unique positive saddle
+loop. It cannot coexist with a limit cycle. For completeness, consider
+the auxiliary quadratic perturbation
+\begin{equation}\label{gc-rotation-perturbation}
+F_{h,\theta}=(AP+\theta Q,Q).
+\end{equation}
+It retains the invariant line $Y=0$ and satisfies
+\[
+\det(F_{h,0},\partial_\theta F_{h,\theta}|_{\theta=0})=-Q^2.
+\]
+The separatrix splitting derivative is therefore a nonzero section
+factor times a strictly negative weighted integral along the loop;
+$Q$ is not identically zero on a nonconstant loop. The integral
+converges by the hyperbolic saddle tail estimates. The saddle quantity
+is strictly negative, so the standard planar saddle-loop unfolding
+theorem produces a nearby limit cycle for one sign of $\theta$
+\cite{PerkoBook}. Any pre-existing limit cycle is hyperbolic by
+\cite{ZK} and persists under this small perturbation. The two cycles
+would be distinct, as the original cycle is disjoint from the compact
+loop and its neighborhood can be chosen separately. This contradicts
+the invariant-line uniqueness theorem for the perturbed quadratic
+field. Thus no positive periodic orbit coexists with the loop.
+
+These three cases prove \eqref{gc-classification}. The exclusions outside
+$(1,h_N)$ were proved by \eqref{gc-dulac-identity} and the real-eigenline
+argument, completing Theorem~\ref{gc-theorem}.

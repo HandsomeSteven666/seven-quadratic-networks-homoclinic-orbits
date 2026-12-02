@@ -1,0 +1,488 @@
+\section{A global rotation identity and a unique transverse homoclinic parameter}
+\label{gr-section}
+
+The shooting construction in Section~\ref{gc-section} reduces the remaining
+global question to the signs of the derivatives of a single analytic
+displacement function. We now prove that every zero is a strict downward
+crossing. The argument uses an energy normalization of generalized
+Li\'enard type. We give the complete coordinate calculation, the strict
+rotation inequality, and the conversion back to the fixed shooting
+section.
+
+\begin{theorem}[Global uniqueness, transversality, and cycle classification]
+\label{gr-global-theorem}
+For every $1<\alpha<\beta$, put $\delta=\beta-\alpha$ and
+\[
+h_N=(\sqrt\beta+\sqrt{\beta-1})^2.
+\]
+There is exactly one number $h_L=h_L(\alpha,\beta)\in(1,h_N)$ for which
+\begin{equation}\label{gr-original-field}
+\dot X=A(X-\alpha Y)(X-\beta Y),\qquad
+\dot Y=Y(X-Y-1),\qquad A=\frac h\delta,
+\end{equation}
+has a homoclinic orbit in the positive quadrant. This trajectory is unique
+up to time translation. The connection is transverse with respect to
+$h$, and therefore also with respect to $A$.
+
+For all $h>0$, the complete classification of positive periodic orbits
+and positive saddle loops is
+\begin{equation}\label{gr-global-classification}
+\begin{array}{c|l}
+0<h\le1
+ & \text{no positive periodic orbit and no positive saddle loop},\\
+1<h<h_L
+ & \text{exactly one positive periodic orbit, attracting and hyperbolic},\\
+h=h_L
+ & \text{exactly one positive saddle loop and no positive periodic orbit},\\
+h>h_L
+ & \text{no positive periodic orbit and no positive saddle loop}.
+\end{array}
+\end{equation}
+The functions $h_L(\alpha,\beta)$ and
+$A_*(\alpha,\beta)=h_L(\alpha,\beta)/(\beta-\alpha)$ are real analytic
+on the whole open parameter domain $\{1<\alpha<\beta\}$.
+\end{theorem}
+
+\subsection{An exact projective reduction}
+\label{gr-projective-subsection}
+
+For the fixed pair $(\alpha,\beta)$ define
+\begin{equation}\label{gr-parameters}
+q=\frac{\alpha\beta}{\alpha+\beta},\qquad
+\varepsilon=\frac{\beta-\alpha}{\alpha+\beta},\qquad
+D=2q-1,\qquad C=D+\varepsilon,\qquad
+\theta=\frac1h.
+\end{equation}
+These definitions give
+\begin{equation}\label{gr-parameter-domain}
+0<\varepsilon<1,\qquad
+D-\varepsilon=\frac{2\beta(\alpha-1)}{\alpha+\beta}>0,
+\qquad
+C=\frac{2\alpha(\beta-1)}{\alpha+\beta}>0.
+\end{equation}
+In particular, the proof does not require $q\ge1$. The inverse formulas are
+\begin{equation}\label{gr-inverse-parameters}
+\alpha=\frac{2q}{1+\varepsilon},\qquad
+\beta=\frac{2q}{1-\varepsilon},\qquad
+\delta=\frac{4q\varepsilon}{1-\varepsilon^2},\qquad
+A=\frac{h(1-\varepsilon^2)}{4q\varepsilon}.
+\end{equation}
+
+Introduce
+\begin{equation}\label{gr-projective-map}
+\xi=\frac{1-2qY/X}{\varepsilon},\qquad
+v=\frac{2q\theta}{X},\qquad
+\frac{d\tau}{dt}=\frac{hY}{\varepsilon}
+=\frac{(1-\varepsilon\xi)X}{2q\varepsilon\theta}>0.
+\end{equation}
+On the open positive quadrant this is an analytic change of coordinates,
+with inverse
+\[
+X=\frac{2q\theta}{v},\qquad
+Y=\frac{\theta(1-\varepsilon\xi)}{v}.
+\]
+Its image is $\{v>0,\ \xi<1/\varepsilon\}$. Direct differentiation,
+using \eqref{gr-inverse-parameters}, first gives
+\[
+\dot X=\frac{h\varepsilon}{4q}X^2(\xi^2-1),\qquad
+\dot v=-\frac\varepsilon2(\xi^2-1),
+\]
+and then yields the exact system
+\begin{equation}\label{gr-gause-system}
+\frac{d\xi}{d\tau}=v-F_\theta(\xi),\qquad
+\frac{dv}{d\tau}=-\gamma(\xi)v,
+\end{equation}
+where
+\begin{equation}\label{gr-gause-functions}
+F_\theta(\xi)=\theta(D+\varepsilon\xi)
+                 -\frac\varepsilon2(\xi^2-1),\qquad
+\gamma(\xi)=\frac{\varepsilon^2(\xi^2-1)}{2(1-\varepsilon\xi)}.
+\end{equation}
+The positive saddle and the other positive equilibrium are mapped to
+\[
+(-1,\theta(D-\varepsilon)),\qquad (1,\theta C),
+\]
+respectively.
+
+Every regular point of a positive homoclinic loop satisfies
+\begin{equation}\label{gr-loop-strip}
+X>\alpha Y,\qquad -1<\xi<\frac1\varepsilon.
+\end{equation}
+Here the first inequality follows directly from the four-region
+description in Section~\ref{gc-first-hits-subsection}: at a zero of the
+global displacement, the two first-hit arcs in
+$\mathcal R_1,\ldots,\mathcal R_4$ join to form the entire loop.
+All four regions lie in $X>\alpha Y$. Alternatively, the southwest
+unstable branch starts on this side, and on $X=\alpha Y$, $0<Y<Y_S$,
+\[
+\frac{d}{dt}(X-\alpha Y)
+=\alpha Y\bigl(1-(\alpha-1)Y\bigr)>0,
+\]
+which prevents a crossing to the other side. The equivalence of
+$X>\alpha Y$ and $\xi>-1$ uses \eqref{gr-inverse-parameters};
+$Y>0$ gives the other strip inequality.
+
+\subsection{A global analytic energy coordinate}
+\label{gr-energy-subsection}
+
+Put
+\begin{equation}\label{gr-log-coordinate}
+y=\log\frac{v}{\theta C},\qquad
+k_\theta(y)=\theta C(e^y-1),\qquad
+\widetilde F_\theta(\xi)
+=\varepsilon(\xi-1)\left(\theta-\frac{\xi+1}{2}\right).
+\end{equation}
+Then \eqref{gr-gause-system} becomes
+\begin{equation}\label{gr-generalized-lienard}
+\frac{d\xi}{d\tau}=k_\theta(y)-\widetilde F_\theta(\xi),\qquad
+\frac{dy}{d\tau}=-\gamma(\xi).
+\end{equation}
+The strictly convex function $R(y)=e^y-y-1$ is positive for $y\ne0$.
+Define
+\begin{equation}\label{gr-energy-map}
+Z=\operatorname{sgn}(y)\sqrt{2\theta C R(y)},
+\qquad Z(0)=0.
+\end{equation}
+This formula is real analytic at $y=0$, since it can also be written as
+\[
+Z=\sqrt{\theta C}\,y\sqrt{\frac{2R(y)}{y^2}},
+\]
+where the last square root is positive and real analytic, with value
+$1$ at $0$. Moreover,
+\begin{equation}\label{gr-energy-derivative}
+\frac{dZ}{dy}=\frac{k_\theta(y)}Z>0\quad(y\ne0),
+\qquad
+\left.\frac{dZ}{dy}\right|_{y=0}=\sqrt{\theta C}>0.
+\end{equation}
+As $y\to\pm\infty$, one has $Z\to\pm\infty$. Consequently
+\eqref{gr-energy-map} is a real analytic diffeomorphism of $\mathbb R$
+onto $\mathbb R$, and its inverse $y_\theta(Z)$ is jointly real analytic
+for $\theta>0$, $Z\in\mathbb R$.
+
+Set
+\begin{equation}\label{gr-a-function}
+a_\theta(Z)=\frac{Z}{k_\theta(y_\theta(Z))}>0,
+\qquad
+a_\theta(0)=\frac1{\sqrt{\theta C}}.
+\end{equation}
+The apparent singularity at $Z=0$ is removable, by
+\eqref{gr-energy-derivative}. With the positive time change
+\begin{equation}\label{gr-second-time}
+\frac{ds}{d\tau}=\frac1{a_\theta(Z)},
+\end{equation}
+system \eqref{gr-generalized-lienard} is exactly
+\begin{equation}\label{gr-rotated-system}
+\frac{d\xi}{ds}=P_\theta(\xi,Z)
+  =Z-a_\theta(Z)\widetilde F_\theta(\xi),\qquad
+\frac{dZ}{ds}=Q(\xi)=-\gamma(\xi).
+\end{equation}
+Write $G_\theta=(P_\theta,Q)$ for this field. The nonsaddle equilibrium
+is now the fixed point $(1,0)$. The saddle is
+\begin{equation}\label{gr-moving-saddle}
+\mathcal S_\theta=(-1,Z_S(\theta)),\qquad
+y_S=\log\frac{D-\varepsilon}{C}<0,\qquad
+Z_S(\theta)=-\sqrt{2\theta C R(y_S)}.
+\end{equation}
+It remains a hyperbolic saddle, since both coordinate transformations are
+diffeomorphisms and both time changes are positive near it.
+
+\subsection{The strict rotation inequality}
+\label{gr-rotation-subsection}
+
+At fixed $Z$ define
+\begin{equation}\label{gr-lambda-definition}
+\lambda_\theta(Z)=-\partial_\theta\log a_\theta(Z).
+\end{equation}
+For $Z\ne0$, this also equals
+$\partial_\theta\log|k_\theta(y_\theta(Z))|$. Implicit
+differentiation of $Z^2=2\theta C R(y)$ gives
+\begin{equation}\label{gr-lambda-formula}
+\theta\lambda_\theta(Z)
+=\frac{1+e^y(y-1)}{(e^y-1)^2},\qquad y=y_\theta(Z),
+\end{equation}
+with the continuous analytic value $1/2$ at $y=0$.
+To verify the strict bounds, put $N(y)=1+e^y(y-1)$. Then
+$N(0)=0$ and $N'(y)=ye^y$, so $N(y)>0$ for $y\ne0$. Also
+\[
+(e^y-1)^2-N(y)=e^y(e^y-y-1)>0\qquad(y\ne0).
+\]
+It follows that
+\begin{equation}\label{gr-lambda-bounds}
+0<\theta\lambda_\theta(Z)<1
+\qquad(\theta>0,\ Z\in\mathbb R).
+\end{equation}
+
+Differentiating \eqref{gr-rotated-system} with respect to $\theta$ at
+fixed $(\xi,Z)$ now gives
+\begin{equation}\label{gr-parameter-derivative}
+\partial_\theta P_\theta
+=-\varepsilon a_\theta(Z)(\xi-1)
+ \left(1-\theta\lambda_\theta(Z)
+             +\frac{\xi+1}{2}\lambda_\theta(Z)\right),
+\qquad \partial_\theta Q=0.
+\end{equation}
+For $\xi>-1$, the expression in parentheses is strictly positive by
+\eqref{gr-lambda-bounds}. Since
+$\gamma(\xi)(\xi-1)>0$ for $-1<\xi<1/\varepsilon$, $\xi\ne1$,
+we obtain the global identity and sign
+\begin{equation}\label{gr-rotation-determinant}
+\begin{split}
+\det(G_\theta,\partial_\theta G_\theta)
+&=\gamma(\xi)\partial_\theta P_\theta\\
+&=-\varepsilon a_\theta(Z)\gamma(\xi)(\xi-1)
+  \left(1-\theta\lambda_\theta(Z)
+             +\frac{\xi+1}{2}\lambda_\theta(Z)\right)<0.
+\end{split}
+\end{equation}
+The inequality holds everywhere in the loop strip except the vertical
+line $\xi=1$, on which the determinant is zero. This is a pointwise
+rotation statement on the whole strip, not a small-parameter estimate.
+
+\subsection{Homoclinic splitting and the moving saddle}
+\label{gr-melnikov-subsection}
+
+Consider any positive homoclinic orbit, and write its image in
+\eqref{gr-rotated-system} as $\Gamma(s)$. Normalize the adjoint weight
+at one fixed regular point by
+\begin{equation}\label{gr-adjoint-weight}
+\rho_G(s)=\exp\left(-\int_0^s
+                  \operatorname{div}G_\theta(\Gamma(r))\,dr\right).
+\end{equation}
+If the saddle eigenvalues are $\nu_s<0<\nu_u$, then
+\[
+G_\theta(\Gamma(s))=O(e^{\nu_u s})\quad(s\to-\infty),
+\qquad
+G_\theta(\Gamma(s))=O(e^{\nu_s s})\quad(s\to+\infty).
+\]
+The divergence tends exponentially to $\nu_s+\nu_u$, so $\rho_G$ is
+asymptotic at each end to a positive constant times
+$e^{-(\nu_s+\nu_u)s}$. In particular,
+\begin{equation}\label{gr-adjoint-tails}
+\rho_G G_\theta=O(e^{-\nu_s s})\to0\quad(s\to-\infty),
+\qquad
+\rho_G G_\theta=O(e^{-\nu_u s})\to0\quad(s\to+\infty).
+\end{equation}
+Because $\partial_\theta G_\theta$ is bounded near the compact loop,
+the integral
+\begin{equation}\label{gr-negative-melnikov}
+\mathcal M_{G,\theta}
+=\int_{-\infty}^{\infty}
+\rho_G(s)\det(G_\theta,\partial_\theta G_\theta)(\Gamma(s))\,ds
+<0
+\end{equation}
+is absolutely convergent. Its sign follows from
+\eqref{gr-rotation-determinant}: a nonconstant homoclinic trajectory
+cannot be contained in $\xi=1$.
+
+For clarity, the dependence of the saddle position on $\theta$ in
+\eqref{gr-moving-saddle} causes no extra splitting term. If $w$ is
+a parameter variation of one of the two separatrices, then
+\[
+w'=DG_\theta(\Gamma)w+\partial_\theta G_\theta(\Gamma),
+\]
+and the determinant identity
+\begin{equation}\label{gr-variation-identity}
+\frac{d}{ds}\left[\rho_G\det(G_\theta,w)\right]
+=\rho_G\det(G_\theta,\partial_\theta G_\theta)
+\end{equation}
+holds. At the appropriate saddle end, $w$ tends to the finite vector
+$\partial_\theta\mathcal S_\theta$, up to terms of the form
+$O((1+|s|)e^{\nu_u s})$ or $O((1+|s|)e^{\nu_s s})$.
+The endpoint expression in \eqref{gr-variation-identity} therefore
+vanishes by \eqref{gr-adjoint-tails}. Integrating along the unstable
+and stable pieces and subtracting gives the usual separatrix splitting
+derivative \cite{MV25}, with \eqref{gr-negative-melnikov} as its signed numerator.
+This proves transversality in the transformed family without imposing
+a fixed-saddle assumption.
+
+\subsection{Covariance of the integral and its sign on the fixed section}
+\label{gr-covariance-subsection}
+
+We next relate the strictly negative integral to the globally oriented
+displacement $\Delta(h)$ in \eqref{gc-Delta}. This also proves the
+strict positivity of the weighted moment that arises in the original
+coordinates.
+
+Write the original field as
+\[
+F_A=(f_A,g_0),\qquad
+f_A=A(X-\alpha Y)(X-\beta Y),\qquad
+g_0=Y(X-Y-1).
+\]
+Let $\Phi_A:(X,Y)\mapsto(\xi,Z)$ denote the total state transformation
+and let $\mu_A=ds/dt>0$ be its total time factor. Since
+\[
+y=\log\frac{v}{\theta C}=\log\frac{2q}{CX},
+\]
+the intermediate coordinate $y$ is independent of $\theta$ when
+$(X,Y)$ is fixed. Equations \eqref{gr-projective-map},
+\eqref{gr-energy-derivative}, and \eqref{gr-second-time} therefore give
+\begin{equation}\label{gr-jacobian-and-time}
+J_A:=\det D\Phi_A=-\frac{2q}{\varepsilon X^2a_\theta(Z)}<0,
+\qquad
+\mu_A=\frac{hY}{\varepsilon a_\theta(Z)}>0,
+\qquad
+\frac{J_A}{\mu_A}=-\frac{2q\theta}{X^2Y}.
+\end{equation}
+
+Here is the covariance calculation, including the parameter dependence
+of the coordinate map. Normalize $\rho_F$ and $\rho_G$ to $1$ at the
+same regular orbit point $(X_0,Y_0)$, and use subscript $0$ to evaluate
+$J_A$ and $\mu_A$ there. The divergence transformation formula is
+\[
+\operatorname{div}G(\Phi_A(z))
+=\frac1{\mu_A(z)}\left(
+\operatorname{div}F_A(z)
++F_A\cdot\nabla\log|J_A|(z)
+-F_A\cdot\nabla\log\mu_A(z)\right).
+\]
+Integrating along the orbit yields
+\begin{equation}\label{gr-weight-covariance}
+\rho_G(s(t))
+=\rho_F(t)\frac{|J_0|}{|J_A(z(t))|}
+                  \frac{\mu_A(z(t))}{\mu_0}.
+\end{equation}
+To account for the moving coordinates, put
+$H_A=(\partial_A\Phi_A)\circ\Phi_A^{-1}$ and use the bracket convention
+$[G,H]=DH\,G-DG\,H$. Differentiation of
+$G=(D\Phi_A F_A/\mu_A)\circ\Phi_A^{-1}$ shows that
+\[
+\partial_A G
+=\left(\frac{D\Phi_A\,\partial_A F_A}{\mu_A}\right)
+       \circ\Phi_A^{-1}
++[G,H_A]+c_A G
+\]
+for a scalar function $c_A$; the last term collects the change of time.
+It has zero determinant with $G$. The bracket term is an exact
+derivative, because
+\[
+\rho_G\det(G,[G,H_A])
+=\frac{d}{ds}\left[\rho_G\det(G,H_A)\right].
+\]
+Here $H_A(\xi,Z)=(0,-Z/(2A))$, since $y$ is independent of $A$ and $Z$ scales as $A^{-1/2}$ at a fixed original point. Thus $H_A$ is bounded near the compact loop, so its endpoint terms
+vanish by \eqref{gr-adjoint-tails}. The direct parameter term has
+determinant $J_A\det(F_A,\partial_A F_A)/\mu_A^2$.
+Using $ds=\mu_A\,dt$ and \eqref{gr-weight-covariance} proves
+\begin{equation}\label{gr-melnikov-covariance}
+\mathcal M_{G,A}=\frac{J_0}{\mu_0}\mathcal M_{F,A},
+\qquad
+\mathcal M_{F,A}:=\int_{-\infty}^{\infty}
+\rho_F\det(F_A,\partial_A F_A)\,dt.
+\end{equation}
+Since $\partial_A\theta=-\theta/A$, one also has
+$\mathcal M_{G,A}=-(\theta/A)\mathcal M_{G,\theta}$.
+Substituting \eqref{gr-jacobian-and-time} into
+\eqref{gr-melnikov-covariance} gives the explicit positive proportionality
+\begin{equation}\label{gr-original-melnikov-sign}
+\mathcal M_{F,A}
+=\frac{X_0^2Y_0}{2qA}\mathcal M_{G,\theta}<0.
+\end{equation}
+
+The remaining original-coordinate moment now has a definite sign.
+Indeed,
+\[
+\det(F_A,\partial_A F_A)=-\frac1A f_Ag_0,
+\]
+and direct differentiation along the homoclinic orbit gives
+\begin{equation}\label{gr-original-total-derivative}
+\frac{d}{dt}\left(\rho_F\frac{g_0^2}{Y}\right)
+=\rho_F\left[
+2f_Ag_0+\left(-2A\frac XY+A(\alpha+\beta)-1\right)g_0^2
+\right].
+\end{equation}
+Both endpoint terms vanish by the hyperbolic saddle estimates; $Y$
+tends to the positive number $Y_S$. Consequently
+\begin{equation}\label{gr-positive-integral}
+\begin{split}
+\mathcal I
+&:=\int_{-\infty}^{\infty}
+\rho_F(t)\left[\frac{X(t)}{Y(t)}
+             -\frac{\alpha+\beta-1/A}{2}\right]g_0(t)^2\,dt\\
+&=-\mathcal M_{F,A}
+=-\frac{X_0^2Y_0}{2qA}\mathcal M_{G,\theta}>0.
+\end{split}
+\end{equation}
+Equivalently, \eqref{gr-rotation-determinant} expresses $\mathcal I$
+as the positive factor $X_0^2Y_0\varepsilon/(2qA)$ times the convergent
+integral
+\[
+\int_{-\infty}^{\infty}
+\rho_G\,a_\theta(Z)\gamma(\xi)(\xi-1)
+\left(1-\theta\lambda_\theta(Z)
+             +\frac{\xi+1}{2}\lambda_\theta(Z)\right)ds.
+\]
+Its integrand is nonnegative and positive off $\xi=1$.
+
+Finally choose $(X_0,Y_0)$ to be the unique loop intersection with the
+fixed section $\Sigma$ in \eqref{gc-section-Sigma}. There
+$F_A=(f_\Sigma,0)$ with $f_\Sigma>0$, and the positively oriented
+section tangent for increasing $Y$ is $(1,1)$. Thus
+\[
+\det(F_A,(1,1))=f_\Sigma>0.
+\]
+Apply the same variation identity as in
+\eqref{gr-variation-identity} to the original unstable and stable
+separatrices. Variations of the first-hit times contribute only vectors tangent to
+$F_A$, whose determinant with $F_A$ vanishes. Since the section difference
+is $\Delta(h)(1,1)$, the variation identity gives
+$f_\Sigma\partial_A\Delta=\mathcal M_{F,A}$.
+Using $h=A\delta$ and \eqref{gr-positive-integral}, we obtain at every
+zero of the single global displacement function
+\begin{equation}\label{gr-downward}
+\Delta'(h)
+=\frac{\mathcal M_{F,A}}{\delta f_\Sigma}
+=-\frac{\mathcal I}{\delta f_\Sigma}<0.
+\end{equation}
+This fixes the same crossing orientation at every homoclinic parameter;
+no independent choices of local separation signs are involved.
+
+\subsection{Uniqueness, the full parameter diagram, and analyticity}
+\label{gr-completion-subsection}
+
+By Theorem~\ref{gc-theorem}, the real analytic function
+$\Delta:(h_-,h_N)\to\mathbb R$ has at least one zero, and all of its
+zeros lie in $(1,h_N)$. Equation~\eqref{gr-downward} makes every zero
+a strict downward crossing. There cannot be two such zeros: immediately
+to the right of the first the function would be negative, while
+immediately to the left of the next it would be positive, forcing an
+intervening zero that is not a strict downward crossing. More formally,
+zeros are isolated, hence finite on the compact interval between any
+two specified zeros, and consecutive downward crossings have incompatible
+intermediate signs. Thus exactly one zero $h_L$ exists.
+
+It follows that $\Delta(h)>0$ on $(1,h_L)$ and
+$\Delta(h)<0$ on $(h_L,h_N)$. The sign classification
+\eqref{gc-classification}, together with the exclusions for $h\le1$
+and $h\ge h_N$, proves \eqref{gr-global-classification} for every
+$h>0$. The trajectory uniqueness and strict bounds on $h_L$ were
+already established in Theorem~\ref{gc-theorem}.
+
+To obtain parameter analyticity, allow $(\alpha,\beta)$ to vary near
+any point of $\{1<\alpha<\beta\}$. The saddle, its two selected local
+separatrices, and their finite transverse intersections with a small
+fixed segment of $X-Y-1=0$ depend real analytically on
+$(\alpha,\beta,h)$. Hence the local displacement does also.
+Equation~\eqref{gr-downward} permits the real analytic implicit function
+theorem to solve for $h$ as a function of $(\alpha,\beta)$.
+These local functions agree wherever their parameter domains overlap,
+by the uniqueness just proved. They therefore define a single real
+analytic $h_L(\alpha,\beta)$ on the entire open wedge. Division by
+$\beta-\alpha>0$ gives the same conclusion for $A_*$ and completes
+the proof of Theorem~\ref{gr-global-theorem}.
+
+\begin{corollary}\label{gr-physical-ratio-corollary}
+In the ratio coordinates \eqref{gr-parameters}, the unique homoclinic
+parameter $h_L(q,\varepsilon)$ is real analytic on
+\[
+\{(q,\varepsilon):0<\varepsilon<1,\ 2q-1>\varepsilon\}.
+\]
+In particular, for each of the seven networks, whose normalized values
+satisfy $q\ge1$, every $0<\varepsilon<1$ has exactly one positive homoclinic
+parameter, transverse in $h$ and in $A$. No smallness restriction on
+$\varepsilon$ is needed.
+\end{corollary}
+
+The subsequent near-fold argument supplies an analytic extension and a
+limiting characterization at $\varepsilon=0$. It is no longer needed to
+establish uniqueness in the open physical parameter range.
+

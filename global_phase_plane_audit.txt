@@ -1,0 +1,225 @@
+INTERNAL INDEPENDENT AUDIT OF THE GLOBAL PHASE-PLANE FOUNDATION
+Date: 2026-12-02 (Asia/Shanghai)
+Status: internal mathematical review, not external peer review.
+
+The carried-forward existence and shooting arguments were inspected in
+their earlier v2 source files. Their complete content is included in this
+bundle in:
+  seven_networks_homoclinic_global.tex
+  global_classification_section.tex
+The physical-space exclusions are included in parameter_map_and_scope.tex.
+
+Purpose.  Check that the new global rotation argument does not depend on an
+unclosed existence, first-hit, compactness, or node-boundary argument.  This
+audit is mathematical reasoning, not a computer-assisted or formal proof.
+It assumes the cited invariant-line limit-cycle theorem, the planar global
+cycle-family termination theorem, and the standard Poincare--Bendixson and
+hyperbolic invariant-manifold theorems in the forms stated in the draft.
+
+VERDICT
+
+No substantive gap was found in the global existence theorem, the first-hit
+construction, the strict node upper bound, the endpoint compactness proof,
+or the sign classification.  The new strict Melnikov sign can therefore be
+combined with those results to obtain global uniqueness and transversality.
+The old draft's limitations concerning arbitrary shape parameter describe
+its earlier status and must be replaced in v3, not retained as conclusions.
+
+1. POSITIVE EQUILIBRIA, HOPF CYCLE, AND GLOBAL CONTINUATION
+
+The quadratic components have no common polynomial factor for 1<alpha<beta.
+There are exactly two open-quadrant equilibria: a hyperbolic saddle S and a
+nonsaddle E.  The trace crosses zero only at h=1.  The explicit quadratic
+Hopf coordinate calculation has negative first Lyapunov coefficient, so a
+stable hyperbolic cycle exists on the h>1 side.
+
+Every positive periodic orbit encloses E and excludes S by index.  A curve
+contained in the positive quadrant has its bounded Jordan interior there,
+so no boundary equilibrium is being omitted from this index count.
+
+At a Y-maximum, the second-derivative identity forces Y_E<Y_max<Y_S.
+Equality would make the point an equilibrium.  At an X-extremum one has
+X=alpha Y or X=beta Y.  The resulting common upper rectangle applies to
+actual cycles even though arbitrary positive trajectories can be unbounded.
+
+For parameters in a fixed compact positive interval, a sequence with
+Y_min->0 would start at (1+Y_min,Y_min)->(1,0).  The limiting boundary
+trajectory X(t)=1/(1-A_bar t) crosses the common X-bound at a finite time
+before blow-up.  Continuous dependence is legitimate on that finite
+interval and yields a contradiction.  The X-minimum identity then gives
+a common positive X-bound.  This excludes every boundary or infinity
+termination at a finite positive parameter.
+
+Hyperbolicity and uniqueness of limit cycles prohibit a fold or turn of the
+continued branch.  A nonisolated positive periodic curve cannot provide an
+unaccounted endpoint: its inner period-annulus boundary would need a center
+or a saddle graphic, whereas its interior contains only the source E.
+
+At a putative endpoint above Hopf, a common strict source Lyapunov ellipse
+excludes E from all nearby cycles and their limits.  A cycle cannot cross
+an outward-only boundary and return; it also cannot remain inside the
+ellipse, where the Lyapunov function strictly increases.  Thus the source
+is excluded by an actual uniform neighborhood, not merely by calling it
+a source.  Collapse to S is impossible because every cycle surrounds the
+distinct point E.  The cited termination theorem consequently leaves a
+nontrivial graphic whose only possible equilibrium vertex is S.  Such a
+graphic contains a trajectory homoclinic to S.
+
+2. REAL EIGENLINE OBSTRUCTION, INCLUDING THE NODE ENDPOINT
+
+For a real eigenvector e at an equilibrium E, the normal component of a
+quadratic field on the full line E+t e is t^2 times a constant.  If that
+constant is nonzero, all regular line crossings have the same orientation.
+The line then cannot contain another equilibrium, in particular S.  A
+Jordan orbit enclosing E must cross in both orientations, a contradiction.
+
+If the constant is zero, the entire line is invariant.  A periodic orbit
+cannot lie on or cross an invariant line.  Nor can a saddle homoclinic
+orbit: a regular intersection would force the entire trajectory to remain
+on that line, and a nonconstant one-dimensional autonomous trajectory
+cannot be homoclinic to the same equilibrium.  Even if S is on the line,
+the line through the interior point E must meet the Jordan boundary at a
+second, regular point.  This deals explicitly with the saddle-on-line case.
+
+At h=h_N the repeated real eigenvalue is still positive and the equilibrium
+is hyperbolic.  There is at least one real eigenvector, which is sufficient
+for the obstruction.  Neither diagonalizability nor distinct eigenvalues
+is required.  Therefore the upper exclusion bound is strict for loops.
+
+3. LOOP GEOMETRY AND THE FOUR FIRST-HIT REGIONS
+
+The northeast unstable branch of S enters a genuinely forward-invariant
+wedge above Y_S, with both coordinates increasing.  It cannot return to S.
+Every positive loop uses the southwest unstable branch.  Its Y-maximum is
+exactly Y_S, and all regular points satisfy Y<Y_S.  This also excludes the
+northwest stable branch, leaving the southeast stable branch as the return.
+
+The minimum Y is below Y_E and lies on Sigma=(1+y,y), 0<y<Y_E.  Every
+crossing of this ray has the same orientation.  The winding number of a
+Jordan loop proves both that E is inside and that the crossing is unique.
+
+R1, southwest unstable branch in forward time:
+  alpha Y<X<beta Y, X<Y+1, 0<Y<Y_S.
+Both coordinates decrease.  The alpha ray and Y-nullcline point inward;
+the only finite exit is the beta ray below E.  A bounded monotone orbit
+which does not exit must converge to an equilibrium.  Strict decrease
+excludes S.  The focus E cannot be approached while remaining in this
+fixed sector, since local angular velocity is bounded away from zero.
+This also works at h=1, where the linear eigenvalues are purely imaginary.
+The origin is excluded by z'=z+O(Y)>alpha/2 for z=X/Y in [alpha,beta].
+Finite-time arrival at an axis or equilibrium cannot occur for a bounded
+solution of the smooth field.
+
+R2, after the first beta-ray crossing:
+  X>beta Y, X<Y+1.
+X increases and Y decreases; Y is already below Y_E.  The beta ray points
+inward, and the region gives a uniform upper X-bound.  A monotone limit
+cannot be E or the origin and there is no other equilibrium in the closure.
+Hence Sigma is hit in finite time, transversely.
+
+R3, southeast stable branch in reverse time:
+  alpha Y<X<beta Y, X>Y+1, Y<Y_S.
+Reverse X increases and reverse Y decreases.  Thus X>=X_S>X_E, while
+X<beta Y supplies an upper X-bound and a positive lower Y-bound.  The
+Y-nullcline points inward in reversed time, and the alpha boundary cannot
+be exited because X increases while Y decreases.  Neither positive
+equilibrium can be the monotone limit.  The finite exit is the beta ray
+above E.
+
+R4, after that reversed beta-ray crossing:
+  X>beta Y, X>Y+1.
+Both coordinates decrease in reverse time, with X>1.  The beta ray points
+inward in reverse time.  The sole possible monotone equilibrium limit is
+E, and the focus sector argument excludes it.  The next finite boundary
+crossing is Sigma, below E, and is transverse.
+
+This construction is valid on the full focus interval (h_-,h_N), not for
+arbitrary source-node parameters.  The old draft correctly states this
+restriction: in the node range the reversed stable branch can instead
+converge to E.  Hyperbolic analytic separatrices, finite flight times, and
+transversality yield a globally patched real analytic first-hit function.
+
+Useful explicit bridge for v3: all four regions satisfy X>alpha Y.  When
+the two first-hit values coincide, the resulting loop is precisely the
+union of these two finite branch segments.  Consequently every regular
+point of every positive loop satisfies X>alpha Y, or xi>-1.  This is the
+domain required by the new rotation determinant.
+
+4. COMPACTNESS AND THE NODE-ENDPOINT FIRST-HIT LIMIT
+
+Loops satisfy the same type of uniform upper bounds as cycles, with
+Y<=Y_S and X<=beta Y_S.  The identical boundary-trajectory argument gives
+uniform separation from both axes on a compact positive parameter range.
+
+At h_N, choose a strict outward source ellipse disjoint from S.  It remains
+strictly outward for all sufficiently nearby parameters.  A loop based at
+the outside saddle cannot enter this ellipse and later return to the
+outside saddle.  Thus an assumed sequence of loops approaching h_N lies
+in one compact set away from the axes and from E.
+
+The chosen local stable and unstable branch points converge analytically.
+For every finite forward time on the unstable branch, and every finite
+reversed time on the stable branch, continuous dependence keeps their
+limiting trajectories in the same compact set.  The four-region argument
+can now be repeated at the node parameter: its only use of the focus
+hypothesis was exclusion of E as a monotone limit, and the compact set
+already excludes E uniformly.  Both limiting first hits therefore occur
+in finite time, transversely.  Their coinciding prelimit coordinates
+produce a loop at h_N, contradicting the eigenline obstruction.
+
+This argument does not assume a vague Hausdorff graphic limit and does
+not mistakenly rule out an E-to-S connection solely from E being a source.
+It explicitly supplies the uniform neighborhood needed to exclude E.
+
+5. SIGN CLASSIFICATION AND NONCOEXISTENCE
+
+Every positive cycle in 1<h<h_N is attracting: a repelling one, together
+with a small outward source ellipse, traps an equilibrium-free annulus
+and would force a second cycle.  This contradicts invariant-line uniqueness.
+
+The two distinguished separatrix arcs and their Sigma connector form a
+Jordan curve.  Near S its lower sector fixes the counterclockwise boundary
+orientation; the segment of H=0 above the two hits remains inside up to S,
+so E is inside.  The connector determinant Delta*A*P gives the claimed
+inward or outward direction without a pictorial assumption.
+
+For Delta>0, the interior minus the source ellipse is positively invariant.
+An initial point outside the one-dimensional stable manifold of S has a
+nontrivial omega-limit.  A boundary graphic could only be homoclinic to S,
+which Delta!=0 excludes.  Poincare--Bendixson therefore gives a cycle.
+
+For Delta<0, a hypothetical cycle cannot cross the connector or either
+separatrix arc.  It must be inside the Jordan domain, since enclosing that
+domain would also enclose S and violate index.  An outer collar of the
+attracting cycle and the pseudo-loop boundary bound a reverse-invariant
+annulus.  Poincare--Bendixson in reverse time forces a second cycle unless
+there is a homoclinic graphic, again excluded by Delta!=0.
+
+At Delta=0, the auxiliary quadratic perturbation (AP+eta Q,Q) retains the
+invariant line and has determinant -Q^2 with respect to eta.  Its convergent
+nonzero Melnikov integral unfolds the negative-saddle-quantity loop into
+a cycle on one side.  A coexisting hyperbolic cycle would persist in a
+disjoint neighborhood, violating invariant-line uniqueness after this
+small perturbation.  Thus the loop and a positive cycle cannot coexist.
+
+6. PHYSICAL-SPACE EXCLUSIONS
+
+For B<=4qa, the first component is the sum of the two terms in the exact
+nonnegative-square decomposition.  A nonconstant closed or homoclinic
+orbit is impossible by monotonicity of X.  At equality, constant X forces
+X=2qY and hence constant Y, so a saddle-node loop is not omitted.
+
+The origin is the only boundary equilibrium.  If an interior orbit were
+to tend to it in forward time, then Y'<=-Y/2 eventually and integral Y dt
+would be finite.  But X'/X>=-B Y keeps X bounded below by a positive
+constant, a contradiction.  Thus a positive orbit homoclinic to a boundary
+equilibrium is not missing from the classification.
+
+FINAL SCOPE NOTE
+
+The companion symbolic script independently checks the displayed algebra
+supporting these arguments.  It does not replace the reasoning above or
+verify the cited external theorems.  The new global sign/rotation argument
+has a separate detailed independent audit in
+  strict_rotation_independent_audit.txt
+and should be included in the final v3 mathematical exposition.

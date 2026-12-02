@@ -1,0 +1,542 @@
+{
+  "title": "Exact symbolic verification of the global rotation proof",
+  "generated_utc": "2026-12-02T02:08:25.471812+00:00",
+  "python_version": "3.12.16",
+  "sympy_version": "1.14.0",
+  "script_sha256": "740a51e46c1a090f9f6140c45b41b114ebe5060f96041da008825de44aaefc0a",
+  "total_checks": 55,
+  "passed_checks": 55,
+  "failed_checks": [],
+  "all_passed": true,
+  "method": "Exact SymPy algebra and exact limits; no floating-point orbit integrations or numerical parameter scans.",
+  "assumptions": [
+    "All physical rates and normalization scales are strictly positive.",
+    "1 < alpha < beta; equivalently 0 < epsilon < 1 and D > epsilon in shape coordinates.",
+    "For the seven networks q is one of 1, 3/2, 2, 3, 4.",
+    "The rotation strip is -1 < xi < 1/epsilon; theta>0 and a_theta(Z)>0.",
+    "All removable expressions at ell=Z=0 use their real analytic continuations."
+  ],
+  "scope": {
+    "established_by_checks": "The stated algebraic identities, coordinate/time factors, exact local coefficient, and covariance prefactors have zero symbolic residuals when all checks pass.",
+    "not_established_by_checks": "This script is not a formal proof of the full theorem. It does not prove global existence, finite first hits, compactness, Jordan-curve arguments, convergence of improper integrals, endpoint cancellations, applicability of external theorems, or absence of further homoclinic roots. Those are analytic and topological arguments in the manuscript and its independent audit."
+  },
+  "checks": [
+    {
+      "name": "physical normalization, both equations",
+      "category": "physical parameters",
+      "passed": true,
+      "residuals": [
+        "0",
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "inverse realization of arbitrary normalized parameters",
+      "category": "physical parameters",
+      "passed": true,
+      "residuals": [
+        "0",
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "seven network values of q",
+      "category": "physical parameters",
+      "passed": true,
+      "residuals": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "nonnegative-square decomposition outside the two-equilibrium region",
+      "category": "physical parameters",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": "The inequality requires B0 <= 4*q*a0; the script checks the identity."
+    },
+    {
+      "name": "shape parameter factorization of the first equation",
+      "category": "parameter coordinates",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "slope and scale coordinate identities",
+      "category": "parameter coordinates",
+      "passed": true,
+      "residuals": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "D-epsilon is positive throughout the slope domain",
+      "category": "parameter coordinates",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": "The displayed factor is positive when 1 < alpha < beta."
+    },
+    {
+      "name": "chemical q restriction equals the product restriction",
+      "category": "parameter coordinates",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "physical shape radicand",
+      "category": "physical parameters",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "physical scale squared",
+      "category": "physical parameters",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": "Positive square roots give the stated h formula."
+    },
+    {
+      "name": "all-rate inverse map recovers a and B",
+      "category": "physical parameters",
+      "passed": true,
+      "residuals": [
+        "0",
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "all-rate inverse map recovers the physical discriminant",
+      "category": "physical parameters",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "both positive equilibria",
+      "category": "global phase plane",
+      "passed": true,
+      "residuals": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "saddle and nonsaddle trace and determinant",
+      "category": "global phase plane",
+      "passed": true,
+      "residuals": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "focus-to-node thresholds",
+      "category": "global phase plane",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "unstable eigendirection polynomial",
+      "category": "global phase plane",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "fixed Dulac multiplier identity",
+      "category": "global phase plane",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "Y-extremum identity",
+      "category": "global phase plane",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "projective slope equation used for boundary avoidance",
+      "category": "global phase plane",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "normal components on the three region boundaries",
+      "category": "global phase plane",
+      "passed": true,
+      "residuals": [
+        "0",
+        "0",
+        "0"
+      ],
+      "note": "Directional inequalities and finite hitting still require the phase-plane proof."
+    },
+    {
+      "name": "Hopf coordinate equations",
+      "category": "global phase plane",
+      "passed": true,
+      "residuals": [
+        "0",
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "supercritical first Lyapunov coefficient",
+      "category": "global phase plane",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "quadratic field to Gause field, both equations",
+      "category": "Gause transformation",
+      "passed": true,
+      "residuals": [
+        "0",
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "first coordinate Jacobian determinant",
+      "category": "Gause transformation",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "first positive time factor in both notations",
+      "category": "Gause transformation",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "centered logarithm is independent of the scale parameter",
+      "category": "Gause transformation",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "logarithmic coordinate Jacobian determinant",
+      "category": "Gause transformation",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "centered first component",
+      "category": "Gause transformation",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "centered logarithmic second component",
+      "category": "Gause transformation",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "energy derivative gives Z_ell = H/Z",
+      "category": "energy transformation",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "energy parameter derivative gives Z_theta = Z/(2 theta)",
+      "category": "energy transformation",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "energy coordinate has nonzero derivative at the origin",
+      "category": "energy transformation",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": "The increasing branch has derivative sqrt(theta*C)>0."
+    },
+    {
+      "name": "second positive time change and first component",
+      "category": "energy transformation",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "second positive time change and second component",
+      "category": "energy transformation",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "total Jacobian equals the product of coordinate Jacobians",
+      "category": "energy transformation",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "total positive time factor equals the product of time factors",
+      "category": "energy transformation",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "Jacobian-to-time ratio",
+      "category": "energy transformation",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "fixed-energy lambda identity",
+      "category": "rotation sign",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "lambda continuation at the origin",
+      "category": "rotation sign",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "lambda numerator derivative for its strict positivity proof",
+      "category": "rotation sign",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "lambda upper-bound convexity certificate",
+      "category": "rotation sign",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "parameter derivative at fixed energy coordinate",
+      "category": "rotation sign",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "rotation determinant sign factorization",
+      "category": "rotation sign",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": "On -1<xi<1/eps, the factored expression is strictly negative except at xi=1."
+    },
+    {
+      "name": "positive bracket written using 0<theta*lambda<1",
+      "category": "rotation sign",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "divergence covariance for the first coordinate/time transformation",
+      "category": "Melnikov covariance",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "energy-stage divergence covariance",
+      "category": "Melnikov covariance",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "adjoint weight covariance differential identity",
+      "category": "Melnikov covariance",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": "The integral normalization is weight(0)=1 on both sections."
+    },
+    {
+      "name": "old indefinite integral coboundary identity",
+      "category": "Melnikov covariance",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "general moving-coordinate Lie-bracket coboundary identity",
+      "category": "Melnikov covariance",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": "Validity of the integrated endpoint cancellation is proved analytically in the manuscript."
+    },
+    {
+      "name": "first-stage parameter covariance, pointwise",
+      "category": "Melnikov covariance",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": "The map (X,Y)->(xi,ell) is parameter independent; its time derivative contributes a vector parallel to the field."
+    },
+    {
+      "name": "actual energy-coordinate parameter covariance, pointwise",
+      "category": "Melnikov covariance",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": "W_theta=(D Phi_theta)^(-1) partial_theta Phi_theta; the Lie-bracket term has the checked weighted coboundary form."
+    },
+    {
+      "name": "Melnikov parameter/coordinate covariance prefactor",
+      "category": "Melnikov covariance",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "old I is minus the original A-Melnikov integral",
+      "category": "Melnikov covariance",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": "Combining this identity with the checked coboundary gives M_F,A=-I."
+    },
+    {
+      "name": "signed old-I to new-Melnikov prefactor",
+      "category": "Melnikov covariance",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": ""
+    },
+    {
+      "name": "shooting h-derivative prefactor",
+      "category": "Melnikov covariance",
+      "passed": true,
+      "residuals": [
+        "0"
+      ],
+      "note": "At the section, f0>0; hence Delta_h and M_G,theta have the same negative sign."
+    }
+  ]
+}

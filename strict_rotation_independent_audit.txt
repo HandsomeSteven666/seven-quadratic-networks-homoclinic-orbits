@@ -1,0 +1,168 @@
+INTERNAL INDEPENDENT AUDIT: GLOBAL HOMOCLINIC UNIQUENESS AND TRANSVERSALITY
+Date: 2026-12-02 (Asia/Shanghai)
+Status: internal mathematical review, not external peer review.
+
+Scope.  Fix 1 < alpha < beta and let delta = beta-alpha,
+q = alpha beta/(alpha+beta), epsilon = delta/(alpha+beta),
+D = 2q-1, C = D+epsilon, h = A delta, theta = 1/h.
+Then 0 < epsilon < 1 and D > epsilon, even without the extra
+chemical restriction q >= 1.  Thus all constants below are positive.
+
+1. Gause coordinates and logarithmic centering
+
+For X,Y > 0 set
+
+  xi = (1-2qY/X)/epsilon,
+  v = 2q theta/X.
+
+Under the positive change d tau/dt = h(1-epsilon xi)X/(2q epsilon),
+the field is
+
+  xi' = v-F_theta(xi),  v' = -g(xi)v,
+  F_theta(xi) = theta(D+epsilon xi)-epsilon(xi^2-1)/2,
+  g(xi) = epsilon^2(xi^2-1)/(2(1-epsilon xi)).
+
+Put y = log(v/(theta C)).  Notice that y = log(2q/(CX)) is actually
+independent of theta when expressed in the original phase variables.
+Then
+
+  xi' = H_theta(y)-L_theta(xi),  y' = -g(xi),
+  H_theta(y) = theta C(exp(y)-1),
+  L_theta(xi) = epsilon(xi-1)[theta-(xi+1)/2].
+
+The center/focus is (xi,y)=(1,0), and the saddle is
+(-1, log((D-epsilon)/(D+epsilon))).  Every positive saddle loop has
+-1 < xi < 1/epsilon at each regular point, as already established from
+X > alpha Y along the loop.
+
+2. Global analytic energy coordinate
+
+Define
+
+  Z = sign(y) sqrt(2 theta C (exp(y)-y-1)).
+
+For each theta>0 this is an increasing real analytic diffeomorphism
+R -> R.  At y=0 its derivative is sqrt(theta C)>0.  Globally,
+
+  dZ/dy = H_theta(y)/Z > 0,
+
+with the quotient continued analytically at y=Z=0.  Let
+a_theta(Z)=Z/H_theta(y_theta(Z))>0.  Change time once more by
+d s/d tau = H_theta(y)/Z = 1/a_theta(Z)>0.  The field becomes
+
+  P_theta(xi,Z) = Z-a_theta(Z)L_theta(xi),
+  Q(xi,Z) = -g(xi).
+
+Both this field and the coordinate changes are jointly real analytic
+for theta>0, -1<xi<1/epsilon and Z in R, and extend near the saddle.
+
+3. Exact derivative at fixed Z
+
+Let lambda_theta(Z) = partial_theta log|H_theta(y_theta(Z))|.  This
+notation is used only away from Z=0; its analytic continuation is
+lambda_theta(0)=1/(2theta).  Implicit differentiation of
+
+  theta C(exp(y)-y-1)=Z^2/2
+
+gives
+
+  theta lambda_theta(Z)
+    = [1+exp(y)(y-1)]/(exp(y)-1)^2.
+
+For y != 0 the numerator is positive.  The denominator minus the
+numerator is exp(y)(exp(y)-1-y)>0.  Therefore
+
+  0 < theta lambda_theta(Z) < 1
+
+for every real Z, including Z=0.  Since partial_theta a=-a lambda,
+
+  partial_theta P_theta
+    = -epsilon a_theta(Z)(xi-1)
+      [1-theta lambda_theta(Z)+lambda_theta(Z)(xi+1)/2].
+
+The bracket is strictly positive throughout xi>-1.  Consequently
+
+  det((P_theta,Q), partial_theta(P_theta,Q))
+    = g(xi) partial_theta P_theta
+    = -epsilon a_theta(Z) g(xi)(xi-1)
+      [1-theta lambda_theta(Z)+lambda_theta(Z)(xi+1)/2]
+    < 0
+
+whenever -1<xi<1/epsilon and xi != 1.  The determinant is zero only
+on xi=1 within this open strip.  In particular it is strictly negative
+on open subarcs of every nonconstant positive saddle loop.
+
+4. Moving saddle and convergence of the Melnikov integral
+
+The saddle moves vertically in the (xi,Z) plane, but this causes no
+extra endpoint term.  If its eigenvalues in the new time are
+lambda_u>0>lambda_s, the standard adjoint vector
+
+  psi(t) = exp(-integral_0^t div F_theta(Gamma(r)) dr) J F_theta(Gamma(t))
+
+decays like exp(-lambda_s t) as t -> -infinity and like
+exp(-lambda_u t) as t -> +infinity.  The derivative of the saddle
+location and the parameter-dependent coordinate changes are bounded
+near the saddle, so their pairings with psi tend to zero at both ends.
+Equivalently, the extra parameter-coordinate terms are Lie brackets
+whose weighted determinant integral is a vanishing boundary term.
+
+The parameter-splitting derivative is therefore, up to its fixed
+nonzero section normalization, the usual convergent Melnikov integral
+
+  M_theta = integral_{-infinity}^{infinity}
+              exp(-integral_0^t div F_theta(Gamma(r)) dr)
+              det(F_theta, partial_theta F_theta)(Gamma(t)) dt.
+
+It is strictly negative.  Thus EVERY positive homoclinic orbit is
+transverse with respect to theta (and therefore with respect to h or A).
+
+5. Orientation relative to the existing global shooting function
+
+The old section is Sigma(eta)=(1+eta,eta), 0<eta<Y_E, where the
+original field has F=(A P,0) with A P>0.  Hence
+
+  det(F, Sigma_eta)=A P>0.
+
+The map (X,Y)->(xi,y) has determinant -2q/(epsilon X^2)<0, and the
+map y->Z has positive derivative.  Thus the transformed section
+normalization det(F_new, (Phi_theta o Sigma)_eta) is strictly negative.
+For Delta=eta_u-eta_s the standard variation-of-constants identity is
+
+  det(F_new,T_new) partial_theta Delta = M_theta,
+
+after a positive adjoint normalization.  The possible theta-dependence
+of the section adds the same displacement to both branches and cancels
+at Delta=0.  Therefore partial_theta Delta>0 at every zero.  Since
+d theta/dh=-1/h^2<0, one obtains
+
+  Delta'(h_L)<0
+
+at EVERY zero of the globally defined analytic shooting function.
+
+6. Consequences
+
+The prior existence theorem supplies at least one zero in (1,h_N).
+All zeros there are simple and all cross from positive to negative as
+h increases.  A continuous differentiable scalar function cannot have
+two distinct zeros with this property: after the first zero its sign
+is negative, whereas just before any second such zero it is positive,
+forcing an intervening zero of the opposite orientation.  Analyticity
+also excludes hidden accumulating zeros inside the interval.  Hence
+there is exactly one homoclinic parameter h_L in (1,h_N).
+
+Using the already proved sign classification, there is exactly one
+attracting hyperbolic cycle for 1<h<h_L, one positive saddle loop and
+no positive cycle at h=h_L, and no positive cycle or loop for h>h_L.
+There are none for h<=1.  The old node bound excludes h>=h_N.
+
+The analytic implicit-function theorem and uniqueness patch the local
+roots into a single globally defined real analytic function h_L(alpha,beta)
+on 1<alpha<beta.  In particular, for each of the seven fixed q values,
+one obtains a single real analytic h_q(epsilon) on all 0<epsilon<1.
+The near-fold result is retained as an asymptotic characterization,
+not as a restriction on the uniqueness/transversality conclusion.
+
+Independent verdict: all identities, endpoint terms, domain conditions,
+orientation factors, and uniqueness inference above have been checked.
+No remaining gap was found in this global rotation argument.

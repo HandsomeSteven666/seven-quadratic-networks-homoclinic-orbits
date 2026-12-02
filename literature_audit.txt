@@ -1,0 +1,324 @@
+LITERATURE AND MANUSCRIPT AUDIT — GLOBAL VERSION (v3)
+Seven quadratic mass-action networks: homoclinic connections
+Audit date in the user's local calendar: 2026-12-02
+
+0. Status, purpose, and scope
+----------------------------
+This appendix records the sources consulted during the work and the final
+targeted recheck. It separates published results, public preprints and
+repositories, and arguments proved in the accompanying manuscript.
+
+The new global uniqueness and transversality argument is a proof presented
+in this manuscript. Its algebra, transformations, endpoint terms, and sign
+conventions received internal cross-checks during preparation. This does
+not constitute formal independent peer review or a machine-checked proof.
+
+The search included GitHub manuscripts, including official OpenAI and
+Anthropic repositories. No unreviewed AI manuscript is an essential lemma
+in the final global proof. The user's permission to consider such a lemma
+was not treated as evidence that a manuscript's assumptions apply.
+
+This is a documented search, not a proof that the literature is exhausted.
+No matching correction in a retrieved result set does not establish that
+no correction exists. An unrefuted claim is not thereby a proved theorem.
+
+1. Exact source of the seven-network question
+--------------------------------------------
+[P1] M. Banaji, B. Boros, J. Hofbauer,
+"Bifurcations in planar, quadratic mass-action networks with few reactions
+and low molecularity," Nonlinear Dynamics 112 (2024), 21425-21448.
+Published journal article; published online 2024-08-16.
+https://doi.org/10.1007/s11071-024-10068-1
+https://link.springer.com/article/10.1007/s11071-024-10068-1
+
+Exact locations: Lemma 32; Remark 34(f), including its seven-network
+diagram; Table 2, Group 3; and the open-question discussion in Section 7.
+The article records seven networks admitting fold and Hopf bifurcations
+without a common double-zero point, and asks about homoclinic existence.
+It identifies the equivalent pairs (1,4) and (3,5).
+
+For an unambiguous mapping to the manuscript, the common reactions are
+    2X -> 3X,  X+Y -> bY,  Y -> 0,  2Y -> cX+dY.
+In the article's order, (b,c,d) is
+    1: (2,2,0)    2: (2,3,0)    3: (2,2,1)
+    4: (3,1,0)    5: (3,2,0)    6: (3,3,0)    7: (3,2,1).
+The manuscript's normalization gives q=(b-1)c/(2-d), hence
+    q = 1, 3/2, 2, 1, 2, 3, 4.
+
+Author's supporting repository, rechecked directly:
+https://github.com/balazsboros/reaction_networks/tree/main/quadratic_2_4_2
+https://github.com/balazsboros/reaction_networks/blob/main/quadratic_2_4_2/README.md
+Its README identifies the notebook and PDF as focal-value calculations
+for [P1]. These files are supporting computations, not an external global
+homoclinic-parameter theorem.
+
+2. External dependencies of the global proof
+------------------------------------------
+[P2] A. Zegeling, R. E. Kooij,
+"Uniqueness of limit cycles in polynomial systems with algebraic
+invariants," Bulletin of the Australian Mathematical Society 49 (1994),
+7-20. Published journal article.
+https://doi.org/10.1017/S0004972700016026
+Publisher PDF:
+https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E4D47784FAAF33F154179CDB4880BC78/S0004972700016026a.pdf/uniqueness-of-limit-cycles-in-polynomial-systems-with-algebraic-invariants.pdf
+
+Theorem 3.2, printed page 12, gives at most one limit cycle, hyperbolic
+when present, for a quadratic system with an invariant algebraic curve
+of degree less than three. The manuscript uses its invariant-line case:
+Y=0 is invariant. This theorem does not assert uniqueness of a parameter
+value producing a homoclinic orbit.
+
+Classical reference: W. A. Coppel, "Some quadratic systems with at most
+one limit cycle," Dynamics Reported 2 (1989), 61-88.
+https://doi.org/10.1007/978-3-322-96657-5_3
+
+Modern published corroboration: A. Gasull, H. Giacomini, "Number of Limit
+Cycles for Planar Systems with Invariant Algebraic Curves," Qualitative
+Theory of Dynamical Systems 22, article 44 (2023), Section 1.
+https://doi.org/10.1007/s12346-023-00746-7
+https://link.springer.com/article/10.1007/s12346-023-00746-7
+Its linked correction was checked:
+https://doi.org/10.1007/s12346-024-01161-2
+That correction concerns open-access/copyright information.
+
+[P3] L. M. Perko, "Global families of limit cycles of planar analytic
+systems," Transactions of the American Mathematical Society 322 (1990),
+627-656. Published journal article.
+https://doi.org/10.1090/S0002-9947-1990-0998357-4
+
+Also: L. Perko, Differential Equations and Dynamical Systems, third edition,
+Texts in Applied Mathematics 7, Springer, 2001, Section 4.7, Theorem 2,
+printed page 400 (Perko's Planar Termination Principle).
+https://doi.org/10.1007/978-1-4613-0003-8
+
+For a relatively prime analytic planar family, a maximal one-parameter
+cycle family is cyclic, becomes unbounded in parameter or phase space,
+or terminates at an equilibrium or separatrix graphic. The manuscript
+checks relative primeness and rules out the unwanted alternatives with
+its own bounds, hyperbolicity, and equilibrium/separatrix arguments.
+The theorem does not alone identify the terminal graphic or prove
+homoclinic-parameter uniqueness.
+
+Access record for the final recheck: the AMS full-text URL was blocked
+to the retrieval tool; its volume contents corroborate the bibliographic
+record. A directly readable copy of Perko's original third-edition book
+was then opened and checked at the following university-hosted PDF:
+https://cs.mcgill.ca/~akroit/math/diffeq/Perko%20Differential%20Equations%20and%20Dynamical%20Systems.pdf
+The joint analyticity and relative-primeness assumptions are explicit at
+Section 4.7's start, printed page 395; Theorem 2 is on printed page 400
+(PDF page 415). This is the author's book text, not a secondhand abstract.
+
+[P4] D. Marín, J. Villadelprat,
+"Derivatives of the Separation Function of Generalized Saddle Connections,"
+Qualitative Theory of Dynamical Systems 24, article 227 (2025).
+Published journal article; accepted 2025-09-15, online 2025-10-03.
+https://doi.org/10.1007/s12346-025-01379-8
+https://link.springer.com/article/10.1007/s12346-025-01379-8
+https://link.springer.com/content/pdf/10.1007/s12346-025-01379-8.pdf
+
+Verified locations and scope:
+  - Section 1, page 2: parameter-dependent saddles and sections are part
+    of the setup; the exact short phrase is "a smooth family of parametrized
+    transverse sections". Equation (1) is the full separation derivative.
+  - Section 4, "The Classical Setting," page 15: moving saddles and moving
+    sections are again explicitly allowed. Lemma 4.1 gives each half-orbit
+    derivative, including its section-motion term.
+  - Lemma 4.2, page 16, proves the weighted endpoint term vanishes. Its proof,
+    pages 18-19, equation (13) and the following limit, handles the derivative
+    of the moving saddle.
+
+Writing d=d_+-d_-, the identical section-motion terms cancel. Thus
+    partial_j d = [det(sigma_r,F)]^(-1)
+                  int exp(-int div F) det(F,partial_j F) dt.
+The manuscript applies this classical hyperbolic formula directly to the
+transformed analytic family. The strict integrand sign is proved here,
+not imported from [P4]. No generalized singular-at-infinity case is needed.
+
+Other standard ingredients: local existence/uniqueness and analytic
+parameter dependence of ODEs; hyperbolic stable/unstable manifolds;
+Hopf bifurcation; Poincare-Bendixson and index arguments; Bendixson-Dulac;
+and the analytic implicit function theorem. Their uses are identified in
+the proof. Standard planar ODE statements can also be found in [P3]'s
+book, Chapters 2-4. The network-specific inequalities and transformations
+are computed in the manuscript, not assumed as general theorems.
+
+3. Additional published BT dependencies for the near-fold supplement
+-------------------------------------------------------------------
+[P5] A. Gasull, H. Giacomini, S. Pérez-González, J. Torregrosa,
+"A proof of Perko's conjectures for the Bogdanov-Takens system,"
+Journal of Differential Equations 255 (2013), 2655-2671.
+Published journal article; arXiv copy also consulted.
+https://doi.org/10.1016/j.jde.2013.07.006
+https://arxiv.org/abs/1303.2065
+
+Role: the global BT homoclinic curve and its rigorous bounds. In the
+convention z'=w, w'=z^2-m^2+(gamma+z)w, the curve gamma=H(m) satisfies
+    5m/7 < H(m) < m,   H(m) > m-1.
+The manuscript's strict derivative H'(m)>0 is derived by weighted integral
+identities; it is not attributed to [P5].
+
+[P6] A. Gasull, H. Giacomini, J. Torregrosa,
+"Some results on homoclinic and heteroclinic connections in planar systems,"
+Nonlinearity 23 (2010), 2977-3001. Published journal article.
+https://doi.org/10.1088/0951-7715/23/12/001
+https://arxiv.org/abs/0912.3490
+Theorem 3.3 supplies an additional primary account of the BT theorem.
+
+These BT results support the near-fold supplement. The full fixed-slope
+global uniqueness proof uses [P4] and its own exact energy transformation;
+it does not extrapolate a local BT branch to all parameter values.
+
+4. Official GitHub mathematics collections: scope and correction recheck
+-----------------------------------------------------------------------
+The final recheck was performed for this v3 audit on the date above.
+
+OpenAI:
+https://github.com/openai/math
+https://github.com/openai/math/blob/main/README.md
+https://github.com/openai/math/blob/main/CONTENTS.md
+https://github.com/openai/math/blob/main/history.md
+
+The README, full manuscript catalogue, and history were retrieved. The
+catalogue was screened for homoclinic, Bogdanov, Takens, Perko, Lienard,
+Liénard, mass-action, chemical reaction, predator, planar quadratic, and
+invariant line. Targeted code/web searches supplemented that index screen.
+This was not a complete proof audit of every manuscript in the repository.
+
+Nearby catalogue families were screened for applicability:
+  - Family 143: uniform limit-cycle bounds and classical quintic Lienard
+    systems. The latter has restoring force -x; it does not give the
+    two-equilibrium homoclinic parameter theorem needed here.
+    https://github.com/openai/math/blob/main/lean/docs/143.md
+    https://github.com/openai/math/blob/main/preprints/two-limit-cycles-for-quintic-lienard-systems-September-24-2026/README.md
+  - Family 149: permanence of weakly reversible mass-action networks.
+    Our seven networks are not weakly reversible; in particular the product
+    complex 3X has no outgoing reaction. The permanence claim is not used.
+
+The repository describes its collection as model-produced research
+materials with varying verification status. A Lean-labelled entry is not
+treated here as a substitute for checking that its formal statement applies.
+The latest retrieved history entry is dated 2026-11-24; the file metadata
+reports modification on 2026-11-25 UTC. Its recorded withdrawals and
+repairs were checked for relevance. None supplies a correction to a lemma
+used in this manuscript; no OpenAI lemma is an external dependency here.
+
+Anthropic:
+https://github.com/anthropics/formal-math
+https://github.com/anthropics/formal-math/blob/main/README.md
+
+This is the official Anthropic formal-mathematics repository. The retrieved
+README was modified 2026-11-30 UTC and lists projects zeta23, 3sum-apsp,
+eth, vp-vnp, and lattices. Those listed topics do not supply the present
+planar homoclinic result. Organization-scoped and repository-scoped web
+searches for homoclinic/quadratic/Lienard were included. No result from
+this repository is used as a lemma. This limited conclusion should not
+be read as an assessment of all Anthropic mathematics.
+
+Independent errata collection, also checked:
+https://github.com/ProofSearch/errata
+https://github.com/ProofSearch/errata/blob/main/README.md
+https://github.com/ProofSearch/errata/issues?q=homoclinic
+https://github.com/ProofSearch/errata/issues?q=Lienard
+https://github.com/ProofSearch/errata/issues?q=limit+cycles
+
+The README identifies these reports as independent of OpenAI. The three
+targeted issue queries returned no matching items in this retrieval.
+Related indexed-web queries also yielded no applicable counterexample
+or correction to the external dependencies above. This is a retrieval
+result, not a certification that a repository has no errors, nor proof
+that every possible spelling or unindexed report was searched.
+
+5. Other GitHub manuscripts included in the search
+-------------------------------------------------
+https://github.com/basedpolymer/chemistry-open-problems/blob/main/candidates/README.md
+Independent chemistry scouting material; its entry concerning the seven
+networks helped identify the question. It is not an official Anthropic
+theorem source and is not used as a mathematical premise.
+
+https://github.com/zinan-huang/Ripple/blob/f344d588c690fd68f4ca80751e4ad3265610c530/docs/audit/CF24-INTERIOR.md
+Independent manuscript inspected earlier in this work. Its Dulac argument
+concerns another population-protocol system on a simplex. It neither proves
+nor contradicts the homoclinic result for the present family.
+
+https://github.com/montronedsp/hilbert16/blob/e22664108e6287e66f408996f9be16830bd28de3/README.md
+Independent AI-assisted project. The inspected README describes numerical
+and symbolic quadratic-cycle investigations and certification work. No
+global homoclinic-parameter lemma from it is used.
+
+https://github.com/AlexenderSokolov/cross-theory-formal-database/blob/3b9207c03d9dc146f393f68bcb683bbc4583979a/editable-corpus/sources/209615/source0.tex
+The retrieved source is a mirror of M. Banaji's manuscript on computing
+fold and cusp bifurcations by dual equations. Its local equilibrium subject
+does not supply the global homoclinic theorem. The mirror is a discovery
+path, not a separate primary theorem publication.
+
+6. Recent and adjacent results not imported as missing lemmas
+------------------------------------------------------------
+[A1] C. Cao, H. Chen, Y. Tang, "New criteria for upper bounds on the number
+of limit cycles in Lienard systems," arXiv:2610.30417v2 (2026).
+Public preprint status in this audit.
+https://arxiv.org/abs/2610.30417
+https://arxiv.org/html/2610.30417v2
+Theorems 1.10 and 1.12 have specific restoring-force, parameter-sign and
+endpoint hypotheses. A formal change to Lienard variables alone does
+not verify them for this family. No conclusion of this preprint is used.
+
+[A2] M. Hayashi, "An improvement of the non-existence region for limit
+cycles of the Bogdanov-Takens system," Archivum Mathematicum 56 (2020),
+199-206. Published journal article.
+https://doi.org/10.5817/AM2020-4-199
+This concerns BT nonexistence bounds, not the derivative statement H'(m)>0
+that is proved separately in our near-fold supplement.
+
+[A3] G. S. K. Wolkowicz, "Bifurcation Analysis of a Predator-Prey System
+Involving Group Defence," SIAM Journal on Applied Mathematics 48 (1988),
+592-606. Published journal article.
+https://doi.org/10.1137/0148033
+https://math.mcmaster.ca/wolkowic/Papers/SIAP_GW_1988.pdf
+The original page image at printed page 603 was checked. Its discussion
+establishes existence under its hypotheses while leaving uniqueness of the
+homoclinic bifurcation uninvestigated. It cannot replace our uniqueness proof.
+
+Other screened paths included Ghazaryan-Manukian-Schecter's Holling-Tanner
+travelling-wave study (2015), a different connection problem:
+https://doi.org/10.1098/rspa.2015.0045
+https://schecter.math.ncsu.edu/holling-tanner.pdf
+and the 2026 Artés-Carles Trullàs classification companion page:
+https://mat.uab.cat/~artes/articles/qwf1sn/qwf1sn.html
+The latter describes a classification modulo islands with numerically
+located connection sets. Neither was imported as a fixed-slope global
+uniqueness theorem for this network family.
+
+7. Reproducible final search strings and proof boundary
+------------------------------------------------------
+The final refresh included these literal indexed-web queries:
+  site:github.com/openai/math homoclinic correction withdrawn erratum
+  site:github.com/anthropics homoclinic quadratic Lienard
+  "seven" "homoclinic" "Banaji" correction
+  "quadratic" "homoclinic" "OpenAI" "Anthropic"
+  site:github.com/ProofSearch/errata/issues "limit cycles"
+  site:github.com/ProofSearch/errata "Liénard"
+  site:github.com/openai/math "homoclinic" "withdrawn"
+  site:github.com/anthropics/formal-math homoclinic
+
+Earlier targeted searches included the terms Gause, concave prey isocline,
+time-scale family, quadratic invariant line, homoclinic displacement
+monotonicity, and Lienard parameter uniqueness, together with the author
+names Banaji, Boros, Hofbauer, Gasull, Giacomini, Torregrosa, and Perko.
+GitHub file-search strings included "Banaji Boros homoclinic" and
+"homoclinic quadratic Lienard". Source statements and hypotheses, rather
+than search snippets alone, determined whether a lemma was imported.
+
+What the manuscript itself proves includes the rate normalization and
+parameter map, confinement and endpoint exclusions, global first-hit
+shooting construction, the exact Gause and logarithmic energy changes,
+the strict rotation determinant, and consistent separation orientation.
+The determinant has a strict sign along every nontrivial homoclinic loop
+apart from isolated section crossings. Applying [P4] makes every zero of
+the global displacement transverse with the same crossing direction.
+Existence plus that direction property gives the unique global parameter;
+analytic implicit-function theory then gives the parameter curve.
+
+Neither finite analyticity alone, invariant-line cycle uniqueness alone,
+nor concavity of a prey isocline is asserted to imply parameter uniqueness.
+No numerical scan is used as a substitute for the global argument.
+No new claim in this manuscript is represented as formally peer reviewed.

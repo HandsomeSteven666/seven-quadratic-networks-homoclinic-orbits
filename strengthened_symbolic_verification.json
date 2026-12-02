@@ -1,0 +1,283 @@
+{
+  "scope": "Exact symbolic identities; not a formalization of the analytic proofs.",
+  "sympy_version": "1.14.0",
+  "passed": 55,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "equilibrium_E_0",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "equilibrium_E_1",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "equilibrium_S_0",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "equilibrium_S_1",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "trace_E",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "det_E",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "trace_S",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "det_S",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "y_extremum",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "node_threshold",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "Hopf_P",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "Hopf_Q",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "Hopf_l1",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "mass_action_normalization_X",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "mass_action_normalization_Y",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "fixed_ratio_factorization_h",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "exact_blowup_v",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "exact_blowup_u",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "blowup_limit_u",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "blowup_limit_v",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "BT_map_Jacobian",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "BT_first_equation",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "BT_second_equation",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "singular_factor_gap",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "network_1_q",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "network_2_q",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "network_3_q",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "network_4_q",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "network_5_q",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "network_6_q",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "network_7_q",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "strengthened_Dulac_identity",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "A_Melnikov_integration_by_parts",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "BT_weighted_velocity",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "BT_weighted_displacement",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "BT_weighted_factor_decomposition",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "BT_m_Melnikov_determinant",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "BT_gamma_Melnikov_determinant",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "epsilon_discriminant_coordinate",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "h_discriminant_coordinate",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "alpha_beta_fixed_q",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "epsilon_factorization",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "scaled_saddle_y",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "scaled_focus_y",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "scaled_v_upper",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "scaled_u_saddle",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "scaled_u_focus",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "scaled_linear_coordinate_velocity",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "scaled_u_extremum_equation",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "scaled_section_X",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "scaled_section_crossing",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "physical_epsilon_coordinate",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "physical_h_coordinate",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "physical_a_parameter",
+      "residual": "0",
+      "passed": true
+    },
+    {
+      "check": "physical_B_parameter",
+      "residual": "0",
+      "passed": true
+    }
+  ]
+}

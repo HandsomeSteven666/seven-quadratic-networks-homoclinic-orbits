@@ -1,0 +1,376 @@
+\documentclass[11pt,a4paper]{article}
+\ifdefined\pdfmapfile
+\pdfmapfile{+lm.map}
+\pdfmapfile{+cm.map}
+\pdfmapfile{+symbols.map}
+\fi
+\usepackage[margin=25mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage{microtype,xcolor,fancyhdr}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!60!black]{hyperref}
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{0pt}
+\setlength{\headheight}{14pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Homoclinic orbits in quadratic reaction networks}
+\fancyhead[R]{\small Preprint}
+\fancyfoot[C]{\thepage}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\R}{\mathbb R}
+\newcommand{\tr}{\operatorname{tr}}
+\title{Homoclinic Orbits in Seven Quadratic\newline Mass-Action Reaction Networks\\[5pt]\large Global existence, uniqueness and transversality}
+\author{Xiuzhi Yang}
+\hypersetup{pdfauthor={Xiuzhi Yang},pdftitle={Homoclinic Orbits in Seven Quadratic Mass-Action Reaction Networks}}
+\date{2 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give a global affirmative solution to the positive homoclinic question for the seven networks in Remark 34(f) of Banaji, Boros and Hofbauer (2024), and prove a stronger statement. For every fixed $1<\alpha<\beta$, the quadratic family
+$\dot X=A(X-\alpha Y)(X-\beta Y)$, $\dot Y=Y(X-Y-1)$
+has exactly one positive homoclinic parameter $h=A(\beta-\alpha)$.
+It lies strictly between the supercritical Hopf value $1$ and the source-node threshold $(\sqrt\beta+\sqrt{\beta-1})^2$.
+The saddle loop is unique and its splitting is transverse in $h$.
+The homoclinic parameter depends real analytically on $(\alpha,\beta)$ throughout the entire open slope domain.
+The key new step is an exact projective and energy-coordinate transformation: the transformed field has a parameter-rotation determinant with one strict sign on every relevant homoclinic arc. A convergent adjoint integral then proves that every zero of a globally defined first-hit displacement is a downward simple crossing, forcing uniqueness.
+Global continuation, compactness, a Dulac identity and a real-eigendirection obstruction establish existence and exclude all missing parameter regimes.
+For each network we obtain one analytic homoclinic graph on the full shape interval $0<\varepsilon<1$, the complete classification of positive periodic and homoclinic orbits, and an exact parametrization of the homoclinic hypersurface in all four positive rate constants.
+The earlier singular near-fold analysis is retained as an independent endpoint description.
+\end{abstract}
+
+\paragraph{Status and scope.}
+ChatGPT was used to assist with the mathematical derivations. This preprint has not undergone peer review.
+The deductions below are proved in the manuscript; established external inputs are identified separately.
+The new energy-coordinate argument closes the all-shape uniqueness and transversality gap left in the earlier version.
+No unreviewed OpenAI or Anthropic manuscript is used as a mathematical premise.
+The companion symbolic checks verify exact identities, while the analytic and topological arguments remain mathematical proofs requiring ordinary expert review.
+The global classification concerns all positive periodic and homoclinic orbits over the full positive rate space of the seven networks.
+The defining homoclinic function is a unique analytic shooting root; no elementary closed formula for that function is asserted.
+
+\paragraph{Main conclusion.}
+With $\delta=\beta-\alpha$ and $h=A\delta$, there is a single real-analytic function
+\[
+h_L=h_L(\alpha,\beta),\qquad
+1<h_L<(\sqrt\beta+\sqrt{\beta-1})^2,
+\qquad 1<\alpha<\beta.
+\]
+There is one attracting hyperbolic positive limit cycle exactly for $1<h<h_L$;
+one positive saddle loop and no positive periodic orbit at $h=h_L$;
+and neither kind for $h\le1$ or $h>h_L$.
+At the loop the globally oriented first-hit displacement satisfies $\partial_h\Delta<0$.
+The full proof culminates in Theorem~\ref{gr-global-theorem}; the exact physical rate criterion is given in Section~\ref{pm:section}.
+
+\section{The networks and an exact common normalization}
+
+The seven networks in \cite[Remark 34(f)]{BBH} have the common form
+\begin{equation}\label{reactions}
+2\mathsf X\xrightarrow{k_1}3\mathsf X,\qquad
+\mathsf X+\mathsf Y\xrightarrow{k_2}b\mathsf Y,\qquad
+\mathsf Y\xrightarrow{k_3}0,\qquad
+2\mathsf Y\xrightarrow{k_4}c\mathsf X+d\mathsf Y.
+\end{equation}
+The numbering and stoichiometries are recorded in Table~\ref{nettable}. The original article identifies their homoclinic question as open; their fold and Hopf loci do not meet at a finite Bogdanov--Takens point. Its companion repository is \cite{BorosRepo}.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{c c c c c c c}
+\toprule
+Network & $b$ & $c$ & $d$ & $r=b-1$ & $s=2-d$ & $q=rc/s$\\
+\midrule
+1&2&2&0&1&2&$1$\\
+2&2&3&0&1&2&$3/2$\\
+3&2&2&1&1&1&$2$\\
+4&3&1&0&2&2&$1$\\
+5&3&2&0&2&2&$2$\\
+6&3&3&0&2&2&$3$\\
+7&3&2&1&2&1&$4$\\
+\bottomrule
+\end{tabular}
+\caption{The seven networks and their five normalized values of $q$.}
+\label{nettable}
+\end{table}
+
+With $r=b-1$ and $s=2-d$, their mass-action equations are
+\begin{equation}\label{physical}
+\dot x=k_1x^2-k_2xy+ck_4y^2,\qquad
+\dot y=rk_2xy-k_3y-sk_4y^2.
+\end{equation}
+Every $k_i$ is strictly positive. Set
+\begin{equation}\label{normalization}
+X=\frac{rk_2}{k_3}x,\qquad
+Y=\frac{sk_4}{k_3}y,\qquad \tau=k_3t,
+\qquad a=\frac{k_1}{rk_2},\quad B=\frac{k_2}{sk_4},\quad q=\frac{rc}{s}.
+\end{equation}
+Direct substitution gives
+\begin{equation}\label{normal}
+X'=aX^2-BXY+qBY^2,\qquad Y'=Y(X-Y-1).
+\end{equation}
+The transformation is a diffeomorphism of the positive quadrant and a positive constant time change. It therefore preserves homoclinic existence. Conversely, any prescribed $a,B>0$ is realizable: take
+\begin{equation}\label{inverse_rates}
+k_2=k_3=1,\qquad k_1=ra,\qquad k_4=\frac1{sB}.
+\end{equation}
+
+\section{A global existence theorem}
+
+\begin{theorem}\label{main}
+Fix $1<\alpha<\beta$ and write $\delta=\beta-\alpha$. The family
+\begin{equation}\label{factor}
+\dot X=A(X-\alpha Y)(X-\beta Y),\qquad
+\dot Y=Y(X-Y-1),\qquad A>0,
+\end{equation}
+has a nonconstant homoclinic orbit entirely in $\R^2_{>0}$ for at least one parameter
+\begin{equation}\label{Ainterval}
+\frac1\delta<A_*\le
+\frac{(\sqrt\beta+\sqrt{\beta-1})^2}{\delta}.
+\end{equation}
+The orbit is homoclinic to the hyperbolic saddle
+\[
+S=\left(\frac\alpha{\alpha-1},\frac1{\alpha-1}\right),
+\]
+whose saddle quantity is strictly negative.
+\end{theorem}
+
+We use two established planar results, stated precisely to make the dependencies explicit.
+
+\paragraph{External result I: invariant-line cycles.}
+A quadratic system with a real invariant straight line has at most one limit cycle, and an existing limit cycle is hyperbolic. See \cite[Theorem 3.2]{ZK}, or the explicit review of this fact in \cite[Section 1]{GG23}; classical sources include \cite{Coppel}. The line $Y=0$ is invariant in \eqref{factor}, so this result applies directly.
+
+\paragraph{External result II: termination of planar cycle families.}
+A maximal one-parameter family of limit cycles of a relatively prime analytic planar system is cyclic, becomes unbounded in parameter or phase space, or terminates at an equilibrium or a separatrix graphic. See \cite{Perko1990}, and \cite[Section 4.7, Theorem 2]{PerkoBook}. In the present family hyperbolicity and uniqueness make the cycle branch a single-valued local graph over $A$, excluding a cyclic family and a turn through a multiple cycle. The polynomial components in \eqref{factor} have no common factor when $1<\alpha<\beta$.
+
+\subsection{Equilibria and a supercritical Hopf bifurcation}
+The only equilibria in the open quadrant are $S$ and
+\[
+E=\left(\frac\beta{\beta-1},\frac1{\beta-1}\right).
+\]
+Writing $J$ for the Jacobian gives
+\begin{align}
+\tr J(S)&=-\frac{A\delta+1}{\alpha-1},&
+\det J(S)&=-\frac{A\delta}{\alpha-1},\label{saddledata}\\
+\tr J(E)&=\frac{A\delta-1}{\beta-1},&
+\det J(E)&=\frac{A\delta}{\beta-1}.\label{focusdata}
+\end{align}
+Thus $S$ is always a hyperbolic saddle. The only possible Hopf value at $E$ is
+\[
+A_H=\delta^{-1},\qquad
+\frac{d}{dA}\tr J(E)=\frac\delta{\beta-1}>0.
+\]
+For completeness, its criticality can be checked without importing the network-specific focal-value calculations. Put $R=\beta-1$ and, at $A=A_H$, use
+\[
+u=Y-Y_E,\qquad
+v=-\frac{(X-X_E)-(Y-Y_E)}{\sqrt R},\qquad \omega=R^{-1/2}.
+\]
+Then
+\begin{align*}
+\dot u&=-\omega v+P(u,v),& P(u,v)&=-\sqrt R\,uv,\\
+\dot v&=\omega u+Q(u,v),& Q(u,v)&=-\frac{\sqrt R}{\delta}
+\bigl((\alpha-1)u^2+2\sqrt R\,uv+v^2\bigr).
+\end{align*}
+The usual planar first-Lyapunov-coefficient formula (with cubic terms zero) is
+\[
+l_1=\frac{P_{uv}(P_{uu}+P_{vv})-Q_{uv}(Q_{uu}+Q_{vv})
+-P_{uu}Q_{uu}+P_{vv}Q_{vv}}{16\omega}.
+\]
+All derivatives are at the origin. Substitution gives
+\begin{equation}\label{l1}
+l_1=-\frac{\alpha(\beta-1)^2}{4(\beta-\alpha)^2}<0.
+\end{equation}
+Consequently a stable, hyperbolic limit cycle exists for $A>A_H$ sufficiently close to $A_H$.
+
+\subsection{Uniform upper bounds for every positive periodic orbit}
+Let $\Gamma$ be a nonconstant positive periodic orbit. At an extremum of $Y$ one has $X=1+Y$, and
+\begin{equation}\label{extremum}
+\ddot Y=AY\bigl(1-(\alpha-1)Y\bigr)
+\bigl(1-(\beta-1)Y\bigr).
+\end{equation}
+At a maximum this is nonpositive. Equality would put the point at $S$ or $E$, impossible on a nonconstant periodic orbit. Hence
+\[
+\frac1{\beta-1}<Y_{\max}<\frac1{\alpha-1}.
+\]
+At an extremum of $X$, either $X=\alpha Y$ or $X=\beta Y$. Therefore all such periodic orbits lie in the same rectangle, independently of $A$:
+\begin{equation}\label{rect}
+0<X<M:=\frac\beta{\alpha-1},\qquad
+0<Y<N:=\frac1{\alpha-1}.
+\end{equation}
+This bounds actual cycles, not arbitrary positive trajectories, some of which may be unbounded.
+
+\subsection{Uniform separation from the boundary}
+Fix a compact parameter interval $[A_0,A_1]\subset(0,\infty)$. We claim that all positive periodic orbits with parameters in this interval lie in a common compact subset of the open quadrant. At a minimum of $X$, the identity $X=\alpha Y$ or $X=\beta Y$ implies $X_{\min}\ge\alpha Y_{\min}$, so it suffices to bound $Y_{\min}$ away from zero.
+
+Otherwise a sequence would have $Y_{\min,n}\to0$, after taking a subsequence if necessary. At a minimum the corresponding point is
+\[
+p_n=(1+Y_{\min,n},Y_{\min,n})\longrightarrow(1,0).
+\]
+Take a subsequence with $A_n\to\bar A>0$. The solution of the limiting system starting at $(1,0)$ is
+\[
+Y(t)=0,\qquad X(t)=\frac1{1-\bar A t}.
+\]
+Choose a time $T<1/\bar A$ for which $X(T)>M+1$. Continuous dependence on parameters and initial data forces the trajectory through $p_n$ to have $X(T)>M$ for large $n$, contradicting \eqref{rect}. Thus $Y_{\min}$ has a positive lower bound. At a minimum of $X$, the identity $X=\alpha Y$ or $X=\beta Y$ implies
+\[
+X_{\min}\ge\alpha Y_{\min}.
+\]
+The claimed compact containment follows. In particular, no finite positive-parameter termination can occur on an axis or at the origin.
+
+\subsection{No periodic orbit for sufficiently large parameters}
+We first record a useful elementary property of quadratic vector fields.
+
+\begin{lemma}\label{real-line}
+A periodic orbit of a planar quadratic vector field cannot enclose an equilibrium that has a real eigenvector.
+\end{lemma}
+\begin{proof}
+Translate the equilibrium to the origin and write $F(z)=Jz+Q(z)$, with $Q$ homogeneous quadratic. If $e$ is a real eigenvector and $n$ is normal to $e$, then on the entire line $z=te$,
+\[
+n\cdot F(te)=t^2 n\cdot Q(e).
+\]
+If the coefficient is nonzero, all crossings of the line have the same normal orientation. A closed trajectory enclosing the origin must cross this line in both orientations, a contradiction. If the coefficient vanishes, the line is invariant and uniqueness of solutions again forbids an enclosing periodic orbit.
+\end{proof}
+
+The index of a periodic orbit is $+1$. The only positive equilibria have indices $+1$ at $E$ and $-1$ at $S$, so every positive periodic orbit encloses $E$ and excludes $S$. At $E$, putting $h=A\delta$, the sign of the eigenvalue discriminant is the sign of
+\[
+(h-1)^2-4h(\beta-1).
+\]
+It is nonnegative for
+\[
+h\ge h_N:=(\sqrt\beta+\sqrt{\beta-1})^2.
+\]
+Consequently $E$ has real positive eigenvalues for
+\begin{equation}\label{AN}
+A\ge A_N:=h_N/\delta,
+\end{equation}
+including the repeated-eigenvalue endpoint. Lemma~\ref{real-line} excludes every positive periodic orbit in that range.
+
+\subsection{Completion of the continuation argument}
+Continue the stable Hopf cycle as $A$ increases from $A_H$. External result I excludes a nonhyperbolic limit cycle anywhere on the branch. Its connected continuation is therefore a graph over an interval $(A_H,A_*)$, with
+\[
+A_H<A_*\le A_N<\infty.
+\]
+There is no return to a previously visited parameter on this branch, since at that parameter there would be either two cycles or a failure of hyperbolicity. The bounds above give uniform compact containment in the positive quadrant near the right endpoint.
+
+For clarity, no regular period annulus can provide an unexamined endpoint. A positive periodic curve encloses only $E$. If it belonged to a maximal period annulus, the inner boundary would have to be a center or an inner separatrix graphic. There is no saddle inside that curve, and for $A>A_H$ the equilibrium $E$ is a hyperbolic source, not a center. Thus positive periodic orbits in this parameter range are isolated.
+
+Also, $E$ cannot lie in a limiting cycle set. At $A_*>A_H$ it is a hyperbolic source. A positive quadratic Lyapunov function gives a small ellipse with strictly outward flow; the same ellipse works for all parameters sufficiently close to $A_*$. A periodic orbit cannot cross this ellipse and return, and cannot stay inside it, where the Lyapunov function strictly increases. Hence the cycles stay uniformly away from $E$.
+
+Apply External result II, equivalently the standard planar compact-limit argument, to the terminating branch. A regular periodic endpoint would be hyperbolic and continue beyond $A_*$, which is impossible. Collapse to $E$ is excluded by the source neighborhood; collapse to $S$ is excluded because the cycles surround the distinct fixed point $E$. Boundary and infinity have already been excluded. The endpoint is therefore a nontrivial separatrix graphic. Its only possible equilibrium vertex is $S$: a source has no incoming nonconstant orbit and is already excluded from the limit set. A graphic with this single hyperbolic saddle as vertex contains a trajectory whose alpha and omega limits are both $S$. This is the required homoclinic orbit. Equation~\eqref{saddledata} gives its strictly negative saddle quantity, completing the proof of Theorem~\ref{main}.
+
+\section{Application to all seven networks with explicit rate families}
+For any of the five values of $q$ in Table~\ref{nettable}, choose
+\begin{equation}\label{chosen-slopes}
+\alpha=\frac{3q}{2},\qquad \beta=3q.
+\end{equation}
+They satisfy $1<\alpha<\beta$ and $q=\alpha\beta/(\alpha+\beta)$. Introduce $h>0$ and prescribe
+\begin{equation}\label{rate-family}
+\boxed{\quad
+k_1=\frac{2rh}{3q},\qquad k_2=k_3=1,\qquad
+k_4=\frac1{3sh}.
+\quad}
+\end{equation}
+Then \eqref{normalization} gives
+\[
+a=A=\frac{2h}{3q},\qquad B=3h,
+\]
+and the normalized first equation factors exactly as in \eqref{factor} with \eqref{chosen-slopes}. Theorem~\ref{main} now proves:
+
+\begin{corollary}\label{seven}
+For each of the seven reaction networks, there is at least one
+\[
+1<h_*\le(\sqrt{3q}+\sqrt{3q-1})^2
+\]
+such that the strictly positive, finite rates \eqref{rate-family} produce a homoclinic orbit entirely in the positive quadrant. The saddle has strictly negative saddle quantity.
+\end{corollary}
+
+This answers the seven-network existence question affirmatively in every case. The map back to physical concentrations is explicitly
+\[
+x=X/r,\qquad y=3hY.
+\]
+The saddle quantity in normalized coordinates is
+\[
+\tr J(S)=-\frac{h_*+1}{3q/2-1}<0.
+\]
+Its sign is preserved by the positive time normalization. The local saddle return exponent is $|\lambda_s|/\lambda_u>1$, so the loop is attracting from its interior. No numerical separatrix match is used in this proof.
+
+\input{global_classification_section}
+\input{global_rotation_section}
+\input{near_fold_section}
+\input{parameter_map_and_scope}
+
+\begin{thebibliography}{99}
+\bibitem{BBH}
+M. Banaji, B. Boros and J. Hofbauer,
+\emph{Bifurcations in planar, quadratic mass-action networks with few reactions and low molecularity},
+Nonlinear Dynamics \textbf{112} (2024), 21425--21448.
+\href{https://doi.org/10.1007/s11071-024-10068-1}{doi:10.1007/s11071-024-10068-1}.
+
+\bibitem{ZK}
+A. Zegeling and R. E. Kooij,
+\emph{Uniqueness of limit cycles in polynomial systems with algebraic invariants},
+Bulletin of the Australian Mathematical Society \textbf{49} (1994), 7--20, Theorem 3.2.
+\href{https://doi.org/10.1017/S0004972700016026}{doi:10.1017/S0004972700016026}.
+
+\bibitem{Coppel}
+W. A. Coppel, \emph{Some quadratic systems with at most one limit cycle},
+Dynamics Reported \textbf{2} (1989), 61--88.
+\href{https://doi.org/10.1007/978-3-322-96657-5_3}{doi:10.1007/978-3-322-96657-5\_3}.
+
+\bibitem{GG23}
+A. Gasull and H. Giacomini,
+\emph{Number of limit cycles for planar systems with invariant algebraic curves},
+Qualitative Theory of Dynamical Systems \textbf{22}, 44 (2023).
+\href{https://doi.org/10.1007/s12346-023-00746-7}{doi:10.1007/s12346-023-00746-7}.
+The 2024 correction concerns open-access and copyright information.
+
+\bibitem{Perko1990}
+L. M. Perko, \emph{Global families of limit cycles of planar analytic systems},
+Transactions of the American Mathematical Society \textbf{322} (1990), 627--656.
+\href{https://doi.org/10.1090/S0002-9947-1990-0998357-4}{doi:10.1090/S0002-9947-1990-0998357-4}.
+
+\bibitem{PerkoBook}
+L. Perko, \emph{Differential Equations and Dynamical Systems}, third edition,
+Texts in Applied Mathematics 7, Springer, 2001. Section 4.7, Theorem 2.
+\href{https://doi.org/10.1007/978-1-4613-0003-8}{doi:10.1007/978-1-4613-0003-8}.
+
+\bibitem{Perko1992}
+L. M. Perko, \emph{A global analysis of the Bogdanov--Takens system},
+SIAM Journal on Applied Mathematics \textbf{52} (1992), 1172--1192.
+\href{https://doi.org/10.1137/0152069}{doi:10.1137/0152069}.
+
+\bibitem{Gasull2013}
+A. Gasull, H. Giacomini, S. P\'erez-Gonz\'alez and J. Torregrosa,
+\emph{A proof of Perko's conjectures for the Bogdanov--Takens system},
+Journal of Differential Equations \textbf{255} (2013), 2655--2671.
+\href{https://doi.org/10.1016/j.jde.2013.07.006}{doi:10.1016/j.jde.2013.07.006}.
+\href{https://arxiv.org/abs/1303.2065}{arXiv:1303.2065}.
+
+\bibitem{MV25}
+D. Mar\'in and J. Villadelprat,
+\emph{Derivatives of the separation function of generalized saddle connections},
+Qualitative Theory of Dynamical Systems \textbf{24}, 227 (2025).
+\href{https://doi.org/10.1007/s12346-025-01379-8}{doi:10.1007/s12346-025-01379-8}.
+Section 1, equation (1), and Section 4.
+
+\bibitem{BorosRepo}
+B. Boros, \emph{Reaction networks}, public computational repository,
+\url{https://github.com/balazsboros/reaction_networks/tree/main/quadratic_2_4_2}.
+Inspected 2 December 2026.
+
+\bibitem{OpenAIMath}
+OpenAI, \emph{Math: contents index}, public repository,
+\url{https://github.com/openai/math/blob/main/CONTENTS.md}.
+Inspected 2 December 2026; no result from this index is a proof dependency here.
+
+\bibitem{AnthropicMath}
+Anthropic, \emph{Formal math}, public repository,
+\url{https://github.com/anthropics/formal-math}.
+Inspected 2 December 2026; no theorem from this repository is used as a proof dependency.
+
+\bibitem{Catalogue}
+\texttt{basedpolymer}, \emph{Chemistry open problems: candidates}, independent public catalogue,
+\href{https://github.com/basedpolymer/chemistry-open-problems/blob/main/candidates/README.md}{GitHub candidate catalogue}.
+Inspected 2 December 2026; used only as a search lead, not as a mathematical lemma.
+\end{thebibliography}
+\end{document}

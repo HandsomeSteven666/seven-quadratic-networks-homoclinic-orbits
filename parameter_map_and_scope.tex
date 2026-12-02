@@ -1,0 +1,219 @@
+\section{The complete homoclinic locus in physical rate space}
+\label{pm:section}
+
+\subsection{Coverage of the entire positive parameter space}
+The origin is the only boundary equilibrium of \eqref{normal}. It cannot be
+the forward endpoint of an orbit contained in the open positive quadrant.
+Indeed, convergence to the origin would imply $\dot Y\le-Y/2$ for all
+sufficiently large times, hence $\int Y\,dt<\infty$. But
+$\dot X/X\ge-BY$, so $X$ would remain bounded below by a positive constant,
+a contradiction. The classification therefore does not omit an interior
+positive orbit homoclinic to a boundary equilibrium.
+
+For the seven networks, $q\ge1$. If $B\le4qa$, then
+\[
+\dot X=a\left(X-\frac{B}{2a}Y\right)^2
+       +B\left(q-\frac{B}{4a}\right)Y^2\ge0.
+\]
+A nonconstant positive periodic or homoclinic orbit is impossible because
+$X$ could not return to the same value. At equality an orbit with constant
+$X$ would have to lie on $X=2qY$, forcing constant $Y$ as well.
+
+When $B>4qa$, define
+\begin{equation}\label{pm:coordinates}
+\varepsilon=\sqrt{1-\frac{4qa}{B}}\in(0,1),\qquad h=B\varepsilon.
+\end{equation}
+Then
+\begin{equation}\label{pm:factorization}
+\alpha=\frac{2q}{1+\varepsilon},\qquad
+\beta=\frac{2q}{1-\varepsilon},\qquad
+A=a=\frac{h(1-\varepsilon^2)}{4q\varepsilon},\qquad B=\frac h\varepsilon.
+\end{equation}
+These identities give the exact factorization \eqref{factor},
+$1<\alpha<\beta$, and $A(\beta-\alpha)=h$. They cover every positive
+parameter pair with two positive equilibria.
+The nonsaddle equilibrium is a sink for $h<1$, a supercritical weak focus
+at $h=1$, and a source for $h>1$; it therefore cannot be the base point of
+a nonconstant positive homoclinic orbit.
+
+\begin{theorem}\label{pm:global-physical-theorem}
+For each
+\[
+q\in\{1,3/2,2,3,4\}
+\]
+there is exactly one real-analytic function
+\[
+h_q:(0,1)\longrightarrow(1,\infty)
+\]
+such that a positive homoclinic orbit occurs in \eqref{normal} if and
+only if $B>4qa$ and
+\begin{equation}\label{pm:locus}
+h=h_q(\varepsilon).
+\end{equation}
+It is given by
+\[
+h_q(\varepsilon)
+=h_L\!\left(\frac{2q}{1+\varepsilon},\frac{2q}{1-\varepsilon}\right),
+\]
+and satisfies
+\begin{equation}\label{pm:global-h-bound}
+1<h_q(\varepsilon)<h_N(q,\varepsilon)
+=\left(\sqrt{\frac{2q}{1-\varepsilon}}
+       +\sqrt{\frac{2q}{1-\varepsilon}-1}\right)^2.
+\end{equation}
+The loop is unique up to time translation, has negative saddle quantity,
+and is transverse in $h$ at every $\varepsilon\in(0,1)$.
+\end{theorem}
+\begin{proof}
+Theorem~\ref{gr-global-theorem} applies to \eqref{pm:factorization} for
+every $\varepsilon\in(0,1)$. Analyticity follows from the analytic
+dependence of the slopes and of $h_L$. The exclusions in the preceding
+paragraphs cover the remaining parameter regimes and possible base
+equilibria.
+\end{proof}
+
+For every fixed $q$ and every fixed $\varepsilon\in(0,1)$, the complete
+classification on the entire half-line $h>0$ is
+\begin{center}
+\begin{tabular}{c l}
+\toprule
+Parameter & Positive periodic and homoclinic orbits\\
+\midrule
+$0<h\le1$ & Neither kind\\
+$1<h<h_q(\varepsilon)$ & One attracting hyperbolic limit cycle\\
+$h=h_q(\varepsilon)$ & One transverse saddle loop; no periodic orbit\\
+$h>h_q(\varepsilon)$ & Neither kind\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here \emph{global} refers to all positive parameters and all positive
+periodic and homoclinic orbits. The table does not classify the limiting
+behavior of every other trajectory.
+
+\subsection{Exact criterion and parametrization in all four rates}
+Put $r=b-1$, $s=2-d$, and
+\[
+\mathcal D_k=k_2^2-4c k_1k_4.
+\]
+If $\mathcal D_k\le0$ there is no positive periodic or homoclinic orbit.
+For $\mathcal D_k>0$, the global coordinates are directly computable:
+\begin{equation}\label{pm:physical-coordinates}
+\varepsilon=\frac{\sqrt{\mathcal D_k}}{k_2}
+=\sqrt{1-\frac{4c k_1k_4}{k_2^2}},\qquad
+h=\frac{\sqrt{\mathcal D_k}}{s k_4}.
+\end{equation}
+Thus a positive homoclinic orbit exists if and only if
+\begin{equation}\label{pm:rate-criterion}
+\boxed{\quad
+\mathcal D_k>0,\qquad
+\frac{\sqrt{\mathcal D_k}}{s k_4}
+=h_q\!\left(\frac{\sqrt{\mathcal D_k}}{k_2}\right).
+\quad}
+\end{equation}
+Equivalently, all positive rate quadruples producing a homoclinic orbit
+are parametrized by
+\begin{equation}\label{pm:all-rates}
+\boxed{
+\begin{aligned}
+k_1&=\frac{r k_2 h_q(\varepsilon)(1-\varepsilon^2)}
+          {4q\varepsilon},&
+k_4&=\frac{k_2\varepsilon}{s h_q(\varepsilon)},\\
+0&<\varepsilon<1,& k_2,k_3&>0.
+\end{aligned}
+}
+\end{equation}
+The map between $(k_1,k_2,k_3,k_4)$ with $\mathcal D_k>0$ and
+$(\varepsilon,h,k_2,k_3)$ is an analytic diffeomorphism, with inverse
+given by the same expressions as \eqref{pm:all-rates} after replacing
+$h_q(\varepsilon)$ by $h$. Accordingly, the homoclinic locus is a single
+connected embedded analytic hypersurface in each network's
+four-dimensional positive rate space. Varying $h$ while fixing
+$\varepsilon,k_2,k_3$ is an actual transverse path within that reaction
+family.
+
+The parameter $k_3$ controls the positive concentration and time
+normalizations. In physical coordinates the base saddle is
+\[
+x_S=\frac{k_3}{r k_2}\frac{\alpha}{\alpha-1},\qquad
+y_S=\frac{k_3}{s k_4}\frac1{\alpha-1}.
+\]
+In particular, every point of the locus has a finite, strictly positive
+rate quadruple and a saddle strictly inside the positive quadrant.
+
+\subsection{The singular endpoint and the period law}
+Theorem~\ref{nf-theorem} identifies the endpoint of the same global
+branch:
+\begin{equation}\label{pm:endpoint}
+h_q(\varepsilon)=h_0(q)+O(\varepsilon),\qquad
+1<h_0(q)<\frac75,\qquad \varepsilon\downarrow0,
+\end{equation}
+where, for the classical BT homoclinic curve $H$ used in that theorem,
+\[
+H\!\left(\frac{2h_0(q)}{2q-1}\right)=\frac2{2q-1}.
+\]
+The branch extends analytically through zero in the regularized family.
+The limit $4qa/B\to1$ along this graph has both $a,B\to\infty$.
+It is a singular end of parameter space, not a finite BT point.
+
+For any fixed $\varepsilon\in(0,1)$ put $h_L=h_q(\varepsilon)$.
+The saddle eigenvalues in normalized time have $\lambda_u>0>\lambda_s$,
+with
+\[
+\lambda_u=
+\frac{\sqrt{(h_L+1)^2+4h_L(\alpha-1)}-(h_L+1)}
+     {2(\alpha-1)},\qquad
+\nu=-\lambda_s/\lambda_u>1.
+\]
+The negative saddle quantity and the proved transversality give the
+standard local return map, in a positive incoming coordinate $\zeta$,
+\[
+\begin{aligned}
+P(\zeta,\mu)&=d(\mu)+C_0(\mu)\zeta^{\nu(\mu)}(1+o(1)),\\
+d(\mu)&=\kappa\mu+O(\mu^2),\qquad \mu=h_L-h,\\
+C_0(\mu),\kappa&>0,\qquad \nu(0)=\nu>1.
+\end{aligned}
+\]
+Its cycle fixed point satisfies $\zeta=\kappa\mu(1+o(1))$.
+The saddle passage takes $-\lambda_u^{-1}\log\zeta+O(1)$ time and the
+remaining flight stays bounded. Consequently
+\begin{equation}\label{pm:period}
+T(h)=\frac1{\lambda_u}\log\frac1{h_L-h}+O(1),
+\qquad h\uparrow h_L.
+\end{equation}
+The physical period is $T(h)/k_3$. This conclusion holds for every
+interior shape parameter, using the usual local saddle passage and
+return-map construction \cite{PerkoBook}.
+
+\section{Verification, dependencies and literature audit}
+\label{pm:verification}
+The new script \texttt{verify\_global\_rotation.py} checks the exact
+projective reduction, energy-coordinate differentiation, parameter
+rotation determinant, Jacobian and time-change factors, adjoint
+covariance factors, and physical rate inversions.
+The retained \texttt{verify\_strengthened.py} checks the earlier
+normalization, Hopf coefficient, Dulac identity, singular scaled
+equations and BT weighted identities. Their JSON reports contain the
+exact residuals.
+These calculations verify algebraic identities; they are not a
+computer-formalized proof of the analytic or topological arguments.
+
+The external proof inputs are the invariant-line uniqueness and
+hyperbolicity theorem \cite{ZK,GG23}, planar cycle-family termination
+\cite{Perko1990,PerkoBook}, and the standard saddle-connection derivative
+formula, including moving saddles and parameter-dependent sections
+\cite[Section 1, equation (1); Section 4]{MV25}.
+The independent endpoint analysis also uses the published global
+BT homoclinic curve and its bounds \cite{Perko1992,Gasull2013}.
+The new energy-coordinate strict-sign argument is derived in full in
+Section~\ref{gr-section}; it is not imported from any AI manuscript.
+
+The search included the original authors' GitHub repository, the
+official \texttt{openai/math} and \texttt{anthropics/formal-math}
+repositories, independent problem catalogues and correction searches.
+The accompanying \texttt{literature\_audit.txt} records retrieval dates,
+precise external theorem locations, and the limited relevance of other
+manuscripts found. No unreviewed AI theorem is a premise.
+Internal independent derivations and exact symbolic checks are
+distinguished from external peer review. The present manuscript is
+an unreviewed research draft, and the search record is not a claim of
+exhaustive worldwide novelty or the absence of every possible objection.

@@ -1,0 +1,292 @@
+\section{The singular near-fold endpoint of the global branch}
+\label{nf-section}
+
+The global existence theorem does not, by itself, assert uniqueness of the homoclinic parameter. In this section we prove that stronger assertion throughout a nonempty range of the fold-ratio parameter. The range is not given an explicit numerical endpoint.
+
+Fix \(q>1/2\), and put
+\[
+D=2q-1,\qquad y_0=D^{-1}.
+\]
+For \(0<\varepsilon<\min\{1,D\}\) and \(h>0\), prescribe
+\begin{equation}\label{nf-parameters}
+B=\frac h\varepsilon,\qquad
+a=\frac{h(1-\varepsilon^2)}{4q\varepsilon}.
+\end{equation}
+These parameters specify an actual member of the normalized mass-action family
+\begin{equation}\label{nf-normal}
+\dot X=aX^2-BXY+qBY^2,\qquad
+\dot Y=Y(X-Y-1).
+\end{equation}
+Its factorization has
+\begin{equation}\label{nf-slopes}
+\alpha=\frac{2q}{1+\varepsilon},\qquad
+\beta=\frac{2q}{1-\varepsilon},\qquad
+\delta=\beta-\alpha,\qquad A=a,\qquad A\delta=h.
+\end{equation}
+In particular \(1<\alpha<\beta\).
+
+\begin{theorem}\label{nf-theorem}
+For every fixed \(q>1/2\), there is \(\varepsilon_0(q)>0\) and a real-analytic function \(h_q(\varepsilon)\), defined on a neighborhood of zero, such that, for every \(0<\varepsilon<\varepsilon_0(q)\), system \eqref{nf-normal} has a positive saddle homoclinic orbit if and only if
+\[
+h=h_q(\varepsilon).
+\]
+This connection is transverse with respect to \(h\), and also with respect to \(A\) when \(\varepsilon\) and \(q\) are fixed. Moreover,
+\[
+1<h_q(0)<\frac75.
+\]
+The value at zero is defined by a regular limiting vector field; \(\varepsilon=0\) is not a choice of finite physical rate constants in \eqref{nf-parameters}.
+\end{theorem}
+
+The argument in this section is an independent local-to-global proof near the singular endpoint. Theorem~\ref{gr-global-theorem} already establishes uniqueness and transversality for every admissible positive \(\varepsilon\). The additional conclusion here is analytic extension to \(\varepsilon=0\), identification of its limiting value, and uniform control of all loops in the singular coordinates.
+
+\subsection{Geometry and parameter bounds used below}
+
+We use the global results of Section~\ref{gc-section}, recording the bounds needed for the singular scaling. Put $Y_S=1/(\alpha-1)$ and $Y_E=1/(\beta-1)$.
+
+\begin{lemma}\label{nf-loop-geometry}
+Every positive homoclinic loop of \eqref{factor} satisfies
+\begin{equation}\label{nf-geometric-bounds}
+Y\le Y_S,\qquad X\le\beta Y_S,\qquad X>\alpha Y
+\end{equation}
+at regular points, with the first inequality strict away from $S$. It uses the southwest unstable branch and the southeast stable branch, encloses $E$, and has exactly one regular minimum of $Y$, below $Y_E$.
+\end{lemma}
+\begin{proof}
+The branch selection, height bound, enclosure, and unique intersection with the lower $Y$-nullcline ray were proved in Section~\ref{gc-loop-geometry-subsection}; the upper bound for $X$ is \eqref{gc-uniform-upper}. For the remaining cone inequality, the southwest unstable branch starts on the side $X-\alpha Y>0$, because its eigendirection has $1<dX/dY<\alpha$. On $X=\alpha Y$ below $S$,
+\[
+(X-\alpha Y)'=\alpha Y\bigl(1-(\alpha-1)Y\bigr)>0.
+\]
+Since all regular points of the loop have $Y<Y_S$, the branch cannot cross back to the other side. This proves the strict cone bound.
+\end{proof}
+
+The fixed Dulac identity \eqref{gc-dulac-identity} and the real-eigendirection argument give the strict window
+\begin{equation}\label{nf-h-window}
+1<h=A(\beta-\alpha)<h_N(\beta):=
+\bigl(\sqrt\beta+\sqrt{\beta-1}\bigr)^2.
+\end{equation}
+Both the Hopf endpoint and the repeated-node endpoint are excluded.
+
+\subsection{Exact scaling and the limiting BT family}
+
+Use the invertible affine coordinates
+\begin{equation}\label{nf-scaling}
+X=2qY+\varepsilon u,\qquad Y=y_0+\varepsilon v.
+\end{equation}
+For \(\varepsilon>0\), the exact transformed equations are
+\begin{align}
+\dot u&=\frac h{4q}\bigl(u^2-X^2\bigr)
+       -2qY(u+Dv),\label{nf-exact-u}\\
+\dot v&=Y(u+Dv),\label{nf-exact-v}
+\end{align}
+where \(X=2q(y_0+\varepsilon v)+\varepsilon u\) and \(Y=y_0+\varepsilon v\). The right-hand side is polynomial in \(u,v,\varepsilon,h\), so it has a regular analytic extension to \(\varepsilon=0\). There it becomes
+\begin{equation}\label{nf-limit}
+\dot u=U_0:=\frac h{4q}(u^2-4q^2y_0^2)-2q(y_0u+v),
+\qquad
+\dot v=y_0u+v.
+\end{equation}
+
+Reverse and rescale time by \(t=-2\sigma\), and introduce
+\begin{equation}\label{nf-BT-map}
+z=-\frac hq u,\qquad
+w=\frac{2h}{q}U_0(u,v).
+\end{equation}
+This triangular polynomial map has Jacobian determinant \(4h^2/q>0\) and a polynomial inverse. At \(\varepsilon=0\) it gives
+\begin{equation}\label{nf-BT}
+z'=w,\qquad
+w'=z^2-m^2+(\gamma_0+z)w,\qquad
+m=2hy_0,\qquad \gamma_0=2y_0.
+\end{equation}
+Applying the same map to \eqref{nf-exact-u}--\eqref{nf-exact-v} for nonzero \(\varepsilon\) produces an analytic perturbation of this limiting field on each fixed compact set.
+
+The published global BT results \cite{Perko1992,Gasull2013} give a real-analytic function \(H(m)\), \(m>0\), such that
+\[
+z'=w,\qquad w'=z^2-m^2+(\gamma+z)w
+\]
+has its saddle homoclinic loop precisely when \(\gamma=H(m)\). The bounds needed here are
+\begin{equation}\label{nf-H-bounds}
+\frac{5m}{7}<H(m)<m.
+\end{equation}
+The lower bound is included in \cite[Theorem 2]{Gasull2013}; that paper also recalls the established upper bound and analyticity. We next derive a strict derivative formula, rather than assuming monotonicity of this curve.
+
+\subsection{Strict monotonicity of the BT homoclinic curve}
+
+\begin{lemma}\label{nf-H-monotone}
+The function \(H\) is strictly increasing and satisfies \(H'(m)>0\) for every \(m>0\).
+\end{lemma}
+
+\begin{proof}
+Fix \(m>0\), set \(\gamma=H(m)\), and let \((z(t),w(t))\) parameterize the loop in forward BT time. Its saddle is \((m,0)\). Define
+\[
+W(t)=\exp\left(-\int_0^t(\gamma+z(s))\,ds\right).
+\]
+Let \(\lambda_s<0<\lambda_u\) be the saddle eigenvalues. Their sum is \(\gamma+m\). Hyperbolicity and the integrability of the displacement on each tail give
+\[
+W(t)=C_\pm e^{-(\lambda_s+\lambda_u)t}(1+o(1))
+\]
+at the two ends, with \(C_\pm>0\). The displacements and velocities are \(O(e^{\lambda_u t})\) as \(t\to-\infty\), and \(O(e^{\lambda_s t})\) as \(t\to+\infty\). It follows that \(W(z-m)\) and \(Ww\) tend to zero at both ends and are absolutely integrable. The squared-velocity integrand \(Ww^2\) is also integrable: its exponential rates are \(\lambda_u-\lambda_s\) at the negative end and \(\lambda_s-\lambda_u\) at the positive end.
+
+At every finite time, \(z(t)<m\). Indeed, a regular maximum above \(m\) would satisfy \(w=0\) and \(z''=z^2-m^2>0\); a regular point with \(z=m,w=0\) would be the saddle itself. The weighted derivative identity
+\[
+(Ww)'=W(z^2-m^2)
+\]
+therefore gives, with vanishing endpoint terms,
+\begin{equation}\label{nf-BT-identity-one}
+\int_{\mathbb R}W(z-m)(z+m)\,dt=0.
+\end{equation}
+An integration by parts, again with the subtracted quantity \(z-m\), gives
+\begin{align}
+I_1:=\int_{\mathbb R}Ww\,dt
+&=\int_{\mathbb R}W(\gamma+z)(z-m)\,dt\nonumber\\
+&=(\gamma-m)\int_{\mathbb R}W(z-m)\,dt>0.\label{nf-BT-identity-two}
+\end{align}
+The second equality uses \eqref{nf-BT-identity-one}; the strict sign uses \(\gamma<m\) and \(z-m<0\). Also set
+\[
+I_2:=\int_{\mathbb R}Ww^2\,dt>0.
+\]
+Only integrands vanishing at the saddle have been integrated; no divergent integral of \(W\) alone is used.
+
+For \(F=(w,z^2-m^2+(\gamma+z)w)\), the parameter determinants are
+\[
+\det(F,\partial_mF)=-2mw,\qquad
+\det(F,\partial_\gamma F)=w^2.
+\]
+The adjoint formula in \cite[Section 1, equation (1)]{MV25} for a signed separatrix displacement \(\Delta\) on a regular transverse section gives
+\[
+\partial_m\Delta=K(-2mI_1),\qquad
+\partial_\gamma\Delta=KI_2,
+\]
+with the same nonzero section factor \(K\) in both expressions. The adjoint vector tends to zero on both tails, so the motion of the saddle with \(m\) contributes no surviving endpoint term. Reversing the section orientation changes both signs and leaves their ratio unchanged. Differentiating \(\Delta(m,H(m))=0\) yields
+\begin{equation}\label{nf-H-prime}
+H'(m)=\frac{2mI_1}{I_2}
+=\frac{2m(m-H(m))\displaystyle\int_{\mathbb R}W(m-z)\,dt}
+{\displaystyle\int_{\mathbb R}Ww^2\,dt}>0.
+\end{equation}
+\end{proof}
+
+For the fixed \(\gamma_0=2y_0\), the bounds \eqref{nf-H-bounds} and Lemma~\ref{nf-H-monotone} imply that
+\[
+H(m_0)=\gamma_0
+\]
+has exactly one solution,
+\begin{equation}\label{nf-h-zero}
+\gamma_0<m_0<\frac{7\gamma_0}{5},
+\qquad h_0=\frac{m_0}{2y_0}\in(1,7/5).
+\end{equation}
+The displacement derivative with respect to \(m\) at fixed \(\gamma_0\) is nonzero by \eqref{nf-BT-identity-two}. Since \(m=2hy_0\), the limiting connection is transverse in \(h\).
+
+The analytic dependence of hyperbolic saddle manifolds and their finite-time extensions to a transverse section now gives an analytic splitting function for \eqref{nf-exact-u}--\eqref{nf-exact-v} near \((\varepsilon,h)=(0,h_0)\). The analytic implicit function theorem supplies an analytic germ \(h_q(\varepsilon)\), with \(h_q(0)=h_0\), and a unique connection in a fixed neighborhood of the limiting loop. Its \(h\)-derivative remains nonzero for small \(\varepsilon\). The inverse scaling then makes this loop positive for small positive \(\varepsilon\). To establish the all-\(h\) uniqueness asserted in Theorem~\ref{nf-theorem}, one must still exclude additional loops outside this neighborhood. We do so next.
+
+\subsection{Uniform scaled bounds for every possible loop}
+
+Fix
+\[
+\bar\varepsilon=\min\{1/2,D/2\},
+\qquad
+N=\frac{1+\bar\varepsilon}{D-\bar\varepsilon},
+\qquad
+\bar\beta=\frac{2q}{1-\bar\varepsilon},
+\qquad
+M=\bar\beta N,
+\]
+and also put
+\[
+V=\frac{2q}{D(D-\bar\varepsilon)},\qquad
+\bar H=h_N(\bar\beta).
+\]
+These constants depend only on \(q\). By Lemma~\ref{nf-loop-geometry} and \eqref{nf-h-window}, every positive homoclinic loop with \(0<\varepsilon\le\bar\varepsilon\) satisfies
+\[
+Y\le N,\qquad X\le M,\qquad 1<h<\bar H.
+\]
+The exact saddle height and the lower cone bound give
+\begin{align}
+v&=\frac{Y-y_0}{\varepsilon}
+\le\frac{2q}{D(D-\varepsilon)}\le V,\label{nf-v-upper}\\
+u&=\frac{X-2qY}{\varepsilon}
+>-\frac{2qY}{1+\varepsilon}\ge-2qN.\label{nf-u-lower}
+\end{align}
+
+At a nonnegative global maximum of \(u\) on the compact loop, \(\dot u=0\), including the case that the maximum were an equilibrium. Equation \eqref{nf-exact-u} implies
+\[
+u^2=X^2+\frac{8q^2}{h}Y(u+Dv)
+\le M^2+8q^2N(u+DV).
+\]
+The last estimate also holds if \(u+Dv<0\), since its proposed upper bound is nonnegative. Define the finite positive constant \(K\) by
+\[
+K^2-8q^2NK-\bigl(M^2+8q^2NDV\bigr)=0.
+\]
+Then \(u\le K\) on every loop. At the global minimum of \(v\), \(\dot v=0\) and \(Y>0\), so \(u+Dv=0\) and \(v\ge-K/D\). All possible scaled loops therefore lie in the single compact rectangle
+\begin{equation}\label{nf-common-rectangle}
+-2qN\le u\le K,\qquad -K/D\le v\le V.
+\end{equation}
+This is a bound in the scaled coordinates themselves, uniform in both \(\varepsilon\) and every admissible homoclinic parameter \(h\).
+
+\subsection{Finite first-hit limits and exclusion of additional roots}
+
+Use the fixed line
+\[
+\Sigma=\{u+Dv=0\}.
+\]
+On this line \(\dot v=0\), and
+\[
+(u+Dv)'=\frac h{4q}(u^2-X^2).
+\]
+Writing \(X_0=2q/D\), the restriction of \(X\) to the line is
+\[
+X=X_0-\frac{\varepsilon}{D}u.
+\]
+The two zeros of its normal component are the two equilibria:
+\[
+u_S=-\frac{2q}{D-\varepsilon},\qquad
+u_E=\frac{2q}{D+\varepsilon}.
+\]
+On the entire ray
+\[
+\Sigma_+(\varepsilon)=\{u+Dv=0,\ u>u_E\}
+\]
+the normal component is strictly positive. The unique minimum of \(Y\) in Lemma~\ref{nf-loop-geometry} is precisely the unique crossing of this ray. Thus the forward southwest unstable branch and the backward southeast stable branch have the same first hit on \(\Sigma_+(\varepsilon)\). On each of these two pre-hit arcs, \(v\) is strictly decreasing in the respective time direction. The middle segment of \(\Sigma\) gives a local maximum, not a first minimum, and the other exterior ray has \(Y>Y_S\), which is excluded.
+
+Suppose now that \(\varepsilon_n\to0^+\), and choose any positive homoclinic parameters \(h_n\). Passing to a subsequence gives
+\[
+h_n\longrightarrow\widehat h\in[1,\bar H].
+\]
+The saddles and their selected local manifolds converge smoothly to those of the limiting scaled field at \(h=\widehat h\). All pre-hit arcs stay in the common rectangle \eqref{nf-common-rectangle}.
+
+We claim that each selected limiting branch reaches \(\Sigma_+(0)\) in finite time. If it did not, the approximating first-hit times would tend to infinity: a bounded subsequence, together with finite-time continuous dependence, would give a limiting finite contact, and an equilibrium cannot be reached in finite time. Consequently the limiting branch would remain in the common compact rectangle for all forward time, or all backward time for the stable branch, with \(v\) monotone decreasing.
+
+Its corresponding omega-limit set must lie in a horizontal line \(v=\mathrm{constant}\). Invariance and the limiting identity
+\[
+\dot v=y_0(u+Dv)
+\]
+then put that set in \(\Sigma\). The only invariant subsets of this line are the equilibria \(S\) and \(E\). The saddle is impossible: the chosen local exit point already has \(v<v_S\), and \(v\) continues decreasing.
+
+If \(\widehat h>1\), the equilibrium \(E\) is a hyperbolic source of the limiting scaled system in its original time orientation. Indeed, its trace and determinant are
+\[
+\tr J(E)=\frac{\widehat h-1}{D},\qquad
+\det J(E)=\frac{\widehat h}{D}.
+\]
+A small positive quadratic Lyapunov ellipse has strictly outward flow, uniformly for nearby \((\varepsilon_n,h_n)\). A homoclinic orbit based at the outside saddle cannot enter this ellipse. Its limiting selected branches therefore cannot approach \(E\), whether they are followed forward or backward.
+
+At \(\widehat h=1\), the linear eigenvalues at \(E\) are nonzero and purely imaginary. In suitable real linear coordinates the angular velocity is bounded away from zero in a sufficiently small punctured neighborhood. Any nonconstant orbit tending to \(E\) must therefore cross the line \(\Sigma\) through \(E\), contradicting the pre-hit half-plane condition. This excludes \(E\) also at this endpoint. The reasoning applies equally to the backward stable branch.
+
+Both limiting first hits thus occur at finite time. They are not equilibria, so they lie strictly on \(\Sigma_+(0)\) and are transverse. Continuous dependence of the local manifolds and the finite-time flows gives convergence of the first-hit points. The two points agree for every \(n\); hence they agree in the limit. The limiting field consequently has a genuine BT homoclinic orbit. By Lemma~\ref{nf-H-monotone} and \eqref{nf-h-zero},
+\[
+\widehat h=h_0.
+\]
+
+The same finite-first-hit argument puts both complete global arcs, together with their smoothly varying local saddle tails, in the fixed neighborhood used to define the implicit-function splitting map. If additional positive homoclinic parameters existed for arbitrarily small positive \(\varepsilon\), a sequence of them would therefore eventually give additional zeros of that very same splitting map near \((0,h_0)\). This contradicts the analytic implicit function theorem. Thus, after reducing \(\varepsilon_0(q)\) if necessary, every positive homoclinic parameter is \(h_q(\varepsilon)\). The derivative in \(h\) is nonzero throughout this range, and \eqref{nf-slopes} transfers this transversality to \(A\) for fixed \(\varepsilon\). This completes the proof of Theorem~\ref{nf-theorem}.
+
+\begin{corollary}\label{nf-cycle-diagram}
+For each fixed \(q>1/2\) and each \(0<\varepsilon<\varepsilon_0(q)\), the positive periodic-orbit part of the \(h\)-diagram is as follows:
+\begin{enumerate}
+\item For \(0<h\le1\), there is no positive periodic orbit or positive homoclinic loop.
+\item For \(1<h<h_q(\varepsilon)\), there is exactly one positive limit cycle; it is stable and hyperbolic.
+\item At \(h=h_q(\varepsilon)\), there is the unique positive homoclinic loop and no positive limit cycle.
+\item For \(h>h_q(\varepsilon)\), there is neither a positive periodic orbit nor a positive homoclinic loop.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+The first assertion follows from \eqref{gc-dulac-identity}. The stable Hopf cycle continues from \(h=1\) until a homoclinic endpoint, by the global argument establishing Theorem~\ref{main}; Theorem~\ref{nf-theorem} makes that endpoint \(h_q(\varepsilon)\). Hyperbolicity preserves stability along this branch. Any other connected interval of cycle parameters would have a finite right endpoint below or at \(h_N(\beta)\). It could not end at another Hopf point, a multiple cycle, a boundary point, or infinity. It would therefore require another homoclinic parameter, contrary to Theorem~\ref{nf-theorem}. A cycle at \(h_q(\varepsilon)\) would persist into \(h>h_q(\varepsilon)\), which has just been excluded. The invariant-line theorem gives uniqueness of each existing cycle.
+\end{proof}
+
+\paragraph{Exact scope of the strengthening.}
+This endpoint analysis proves analytic continuation through \(\varepsilon=0\) in the regularized family, with \(h_q(0)=h_0\in(1,7/5)\). Its proof also independently excludes additional distant loops near that endpoint. The global uniqueness and transversality on the whole admissible positive shape interval follow from Theorem~\ref{gr-global-theorem}, so no numerical value of the auxiliary bound \(\varepsilon_0(q)\) is needed for the global classification. Every physical conclusion uses a fixed positive \(\varepsilon\), for which the rates are finite and strictly positive.
