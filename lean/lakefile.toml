@@ -1,0 +1,12 @@
+name = "SevenHomoclinicLean"
+version = "1.0.0"
+defaultTargets = ["SevenHomoclinic"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+
+[[lean_lib]]
+name = "SevenHomoclinic"
+roots = ["Core", "Orbit", "Bounds", "Analytic", "Boundary", "High", "HomHigh", "Uniqueness", "Strict", "Source", "UniformSource", "ExcludeSource", "Endpoint", "HopfEnergy", "OuterEnergy", "Trap", "GlobalODE", "Flow", "ApproxFlow", "TrapSol", "TrapCurve", "TrappedTrajectory", "Omega", "OmegaFlow", "ApproxTwoSided", "Recurrence", "Transverse", "Angular", "Polar", "RadialOrder", "AngularTrap", "CycleMap", "AngularPeriodic", "EndpointLimit", "ParamFlow", "NormalParam", "ReturnBox", "EndpointOrbit", "Turning", "BracketPersistence", "TurningTimes", "ArcOrder", "Descending", "ActualArcs", "TurnSequence", "ExtremaOrder", "ExtremaLimits", "SaddleConvergence", "Remaining", "EndpointFlow", "FlightBound", "LimitCycleContradiction", "MonotoneTail", "OscillationSaddle", "LocalCycleBox", "Jacobian", "IntegratingFactor", "JacobianAt", "DetError", "RestoringData", "RestoringOscillation", "ReverseLimits", "ReverseMax", "HomoclinicGap", "ReverseSaddle", "SaddleTerminationFull", "ReturnNondegenerate", "FlowTaylor", "ReturnSetup", "SectionDet", "QuotientLimit", "ReturnMultiplier", "Projective", "ProjectiveODE", "LienardCriterion", "DivergenceReduction", "CycleMean", "CycleStrip", "ShiftedDamping", "ProjectiveCycle", "ProjectiveTrajectory", "SetupPeriodic", "DampingIntegral", "PrimitiveCycle", "ProjectiveTurns", "ProjectiveArcs", "ArcNestingLocal", "TwoTurns", "CenteredCycle", "HorizontalVelocity", "Kappa", "RotationCorrection", "ParamReturnSetup", "NeutralRotation", "ParamDetDerivative", "ParamDetError", "ParamSectionDet", "ParamReturnMultiplier", "LocalFold", "RightPersistence", "RightEndpoint", "PrimitiveIntegral", "PlanarCycleArches", "MonotoneGraph", "CycleGraphs", "GraphGeometry", "NestedHGraphs", "GraphSubstitution", "ShiftedCycle", "CycleCuts", "CycleCentralIntegrals", "CycleRightIntegral", "NestedIntegrals", "CentralComparison", "ZhangComparison", "CycleSection", "SectionNest", "PrimitiveTrace", "SevenClosure", "OriginalNetwork", "PhysicalBifurcation", "PhysicalSaddleAudit", "Final"]

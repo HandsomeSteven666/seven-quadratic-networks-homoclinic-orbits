@@ -1,0 +1,20 @@
+import Final
+#print axioms SevenHomoclinic.network_stoichiometry_exact
+#print axioms SevenHomoclinic.network_q_exact
+#print axioms SevenHomoclinic.physical_partial_derivatives
+#print axioms SevenHomoclinic.saddle_characteristic_roots
+#print axioms SevenHomoclinic.setup_return_multiplier
+#print axioms SevenHomoclinic.neutral_parameter_multiplier_negative
+#print axioms SevenHomoclinic.nested_damping_strict
+#print axioms SevenHomoclinic.nested_section_order
+#print axioms SevenHomoclinic.no_bad_pair_unconditional
+#print axioms SevenHomoclinic.hopf_start_unconditional
+#print axioms SevenHomoclinic.saddle_termination_unconditional
+#print axioms SevenHomoclinic.normalized_existence_unconditional
+#print axioms SevenHomoclinic.seven_networks_homoclinic_unconditional
+#print axioms SevenHomoclinic.original_seven_networks_exact
+#print axioms SevenHomoclinic.physical_cycle_iff_normalized
+#print axioms SevenHomoclinic.normalized_homoclinic_endpoint
+#print axioms SevenHomoclinic.original_seven_homoclinic_endpoint
+#print axioms SevenHomoclinic.remark34f
+#check SevenHomoclinic.remark34f

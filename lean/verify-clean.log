@@ -1,0 +1,580 @@
+Independent clean replay: Lean and Mathlib pinned
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Mathlib revision: c44e0c8ee63ca166450922a373c7409c5d26b00b
+Source list count: 124
+BUILD Core
+Core.lean:33:67: warning: unused variable `hB`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+Core.lean:44:5: warning: unused variable `hr`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+Core.lean:65:67: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+Core.lean:65:67: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+BUILD Orbit
+'SevenHomoclinic.translate_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.seven_networks_of_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Bounds
+'SevenHomoclinic.periodic_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Analytic
+'SevenHomoclinic.derivatives_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.derivatives_y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.hopf_coefficient_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.hopf_coefficient_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.node_discriminant_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Boundary
+'SevenHomoclinic.y_exp_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.derivative_lower_bound_on_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.uniform_boundary_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD High
+High.lean:8:62: warning: unused variable `hA`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'SevenHomoclinic.exists_eigen_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.normal_projection_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.no_periodic_line_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.no_nonconstant_high_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD HomHigh
+HomHigh.lean:141:67: warning: unused variable `hA`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'SevenHomoclinic.global_max_of_two_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.homoclinic_Y_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.no_high_homoclinic' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Uniqueness
+'SevenHomoclinic.global_solution_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.equilibrium_hit_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.local_ode_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.homoclinic_never_hits_equilibrium' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Strict
+'SevenHomoclinic.strict_periodic_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.strict_homoclinic_Y_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Source
+'SevenHomoclinic.source_form_coercive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.source_linear_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.focus_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD UniformSource
+'SevenHomoclinic.uniform_source_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ExcludeSource
+ExcludeSource.lean:7:20: warning: unused variable `X`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'SevenHomoclinic.focusLyap_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.source_small_sublevel_contained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.uniform_source_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Endpoint
+'SevenHomoclinic.first_cycle_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.periodic_meets_focus_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.first_cycle_endpoint_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.normalized_existence_of_planar_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD HopfEnergy
+'SevenHomoclinic.exact_hopf_energy_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.hopf_energy_local_dissipation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.actual_quartic_coefficient_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD OuterEnergy
+OuterEnergy.lean:9:21: warning: unused variable `a`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+OuterEnergy.lean:9:25: warning: unused variable `A`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'SevenHomoclinic.critical_chart_matches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.actual_hopf_local_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.outer_energy_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Trap
+'SevenHomoclinic.positive_chart_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.critical_trap_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.hopfStart_of_trap' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD GlobalODE
+'SevenHomoclinic.finite_window_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.bounded_lipschitz_global_solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.bounded_cutoff_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Flow
+'SevenHomoclinic.flow_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.flow_dist_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.flow_continuous_init' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ApproxFlow
+'SevenHomoclinic.approx_flow_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.approx_flow_tendsto_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD TrapSol
+'SevenHomoclinic.outer_energy_actual_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.inner_energy_actual_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.region_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.critical_trap_forward_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD TrapCurve
+'SevenHomoclinic.critical_trap_curve_forward_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD TrappedTrajectory
+'SevenHomoclinic.criticalVectorField_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.trapped_trajectory' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Omega
+'SevenHomoclinic.omega_compact_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.omega_of_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.omega_has_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.trap_omega_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD OmegaFlow
+'SevenHomoclinic.flow_continuous_init_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.omega_flow_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.compact_invariant_equilibrium_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ApproxTwoSided
+'SevenHomoclinic.approx_flow_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Recurrence
+'SevenHomoclinic.minimal_invariant_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.minimal_orbit_recurrent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.trap_recurrent_nonstationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Transverse
+'SevenHomoclinic.flow_time_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.positive_deriv_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.transverse_returns' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Angular
+'SevenHomoclinic.angular_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.angular_pos_near_hopf' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Polar
+'SevenHomoclinic.polar_unit_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.theta_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.polar_unit_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.theta_order_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD RadialOrder
+RadialOrder.lean:92:67: warning: unused variable `hP`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'SevenHomoclinic.polar_equal_after_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.polar_ray_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.radial_sequence_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD AngularTrap
+'SevenHomoclinic.critical_trap_positive_angular_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD CycleMap
+CycleMap.lean:33:8: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+CycleMap.lean:33:8: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'SevenHomoclinic.chart_cycle_to_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD AngularPeriodic
+'SevenHomoclinic.rotating_recurrent_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.cycle_exists_of_angular_trap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.hopf_start_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD EndpointLimit
+EndpointLimit.lean:78:50: warning: `HasDerivAt.prod` has been deprecated: use `HasDerivAt.prodMk` instead
+EndpointLimit.lean:41:48: warning: unused variable `ha`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+EndpointLimit.lean:41:59: warning: unused variable `hb`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'SevenHomoclinic.endpointK_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.normalField_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.compact_endpoint_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ParamFlow
+'SevenHomoclinic.param_flow_seq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.param_flow_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD NormalParam
+'SevenHomoclinic.normal_param_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ReturnBox
+'SevenHomoclinic.return_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.return_time_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.return_endpoint_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD EndpointOrbit
+'SevenHomoclinic.normal_equilibrium_hit_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.normal_pair_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.endpoint_limit_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Turning
+Turning.lean:24:59: warning: unused variable `hb`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+Turning.lean:24:70: warning: unused variable `hA`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'SevenHomoclinic.endpoint_height_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.endpoint_turning_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.endpoint_height_deriv_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD BracketPersistence
+'SevenHomoclinic.cycle_from_fixed_shooting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.bracket_implies_parameter_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD TurningTimes
+'SevenHomoclinic.signed_deriv_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.first_later_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.consecutive_turn_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ArcOrder
+ArcOrder.lean:11:5: warning: unused variable `hL1`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+ArcOrder.lean:11:44: warning: unused variable `hU2`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+ArcOrder.lean:13:5: warning: unused variable `hF0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'SevenHomoclinic.nested_arches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.graph_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.ascending_arc_nesting' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Descending
+'SevenHomoclinic.reversed_reflect_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.descending_arc_nesting' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ActualArcs
+'SevenHomoclinic.actual_ascending_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.actual_descending_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.next_endpoint_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.consecutive_endpoint_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD TurnSequence
+'SevenHomoclinic.oscillation_of_unbounded_turns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.oscillation_times_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ExtremaOrder
+'SevenHomoclinic.axis_height_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.asc_nesting_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.desc_nesting_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.extrema_strict_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ExtremaLimits
+'SevenHomoclinic.axis_focus_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.extrema_height_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD SaddleConvergence
+'SevenHomoclinic.omega_singleton_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.saddle_limit_forward_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Remaining
+'SevenHomoclinic.endpoint_height_limits_imply_homoclinic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.saddle_termination_of_height_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.normalized_existence_of_two_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD EndpointFlow
+'SevenHomoclinic.endpoint_bounded_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.extrema_state_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.flow_return_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD FlightBound
+FlightBound.lean:109:27: warning: unused variable `hu`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'SevenHomoclinic.compact_positive_perturbation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.flightP_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.flight_duration_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD LimitCycleContradiction
+'SevenHomoclinic.cycle_from_endpoint_flow_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.min_axis_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.osc_max_limit_saddle' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD MonotoneTail
+'SevenHomoclinic.eventual_mono_bounded_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.eventual_anti_bounded_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.height_limit_if_no_late_turns' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD OscillationSaddle
+OscillationSaddle.lean:119:43: warning: 'exact mem_Iic.mpr le_rfl' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+OscillationSaddle.lean:131:43: warning: 'exact mem_Iic.mpr le_rfl' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+OscillationSaddle.lean:119:43: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+OscillationSaddle.lean:131:43: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'SevenHomoclinic.flight_time_diverges_of_distinct_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.oscillatory_endpoint_homoclinic' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD LocalCycleBox
+'SevenHomoclinic.local_cycle_box_exists_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.cycle_at_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.local_cycle_box_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Jacobian
+'SevenHomoclinic.normalField_exact_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.normal_remainder_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.determinant_difference_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD IntegratingFactor
+'SevenHomoclinic.intFactor_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.det_integrating_factor_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.intFactor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD JacobianAt
+'SevenHomoclinic.determinant_difference_derivative_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD DetError
+DetError.lean:10:15: warning: unused variable `hK`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'SevenHomoclinic.determinant_error_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD RestoringData
+'SevenHomoclinic.restoring_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.restoring_ascending' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.restoring_consecutive_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD RestoringOscillation
+'SevenHomoclinic.restoring_oscillation_of_unbounded_turns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.restoring_extrema_strict_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ReverseLimits
+'SevenHomoclinic.reverse_extrema_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.reverse_extrema_state_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ReverseMax
+'SevenHomoclinic.reverse_max_limit_saddle' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD HomoclinicGap
+'SevenHomoclinic.homoclinic_from_gap_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ReverseSaddle
+'SevenHomoclinic.reverse_oscillation_homoclinic' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD SaddleTerminationFull
+'SevenHomoclinic.restoring_height_limit_no_late_turns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.saddle_termination_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.normalized_existence_of_persistence' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ReturnNondegenerate
+'SevenHomoclinic.derivative_bracket_persistence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.cycle_persistence_of_nondegenerate_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.normalized_existence_of_nondegenerate_return' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+BUILD FlowTaylor
+FlowTaylor.lean:54:55: warning: unused variable `hm`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'SevenHomoclinic.flow_time_taylor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.heightGap_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.derivative_height_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ReturnSetup
+'SevenHomoclinic.setup_time_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.setup_time_shift_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD SectionDet
+SectionDet.lean:84:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'SevenHomoclinic.section_det_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.setup_det_section_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD QuotientLimit
+QuotientLimit.lean:7:57: warning: unused variable `hM`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+QuotientLimit.lean:35:6: warning: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+QuotientLimit.lean:35:6: warning: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+'SevenHomoclinic.quadratic_error_div_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.linear_approx_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ReturnMultiplier
+ReturnMultiplier.lean:85:68: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ReturnMultiplier.lean:107:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'SevenHomoclinic.setup_det_transport_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.setup_return_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Projective
+Projective.lean:62:43: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'SevenHomoclinic.proj_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.proj_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.exp_lambda_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ProjectiveODE
+'SevenHomoclinic.projective_vector_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.gamma_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.strict_rotation_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD LienardCriterion
+LienardCriterion.lean:24:60: warning: unused variable `hR`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'SevenHomoclinic.lienardRatio_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.lienardRatio_deriv_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.zhang_sign_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD DivergenceReduction
+'SevenHomoclinic.nondegenerate_of_divergence_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.normalized_existence_of_divergence_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD CycleMean
+'SevenHomoclinic.setup_logheight_integral_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.setup_trace_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD CycleStrip
+'SevenHomoclinic.periodic_no_upcrossings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.periodic_strict_saddle_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ShiftedDamping
+'SevenHomoclinic.ratio_strict_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.ratio_strict_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.shifted_left_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.shifted_left_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.shifted_right_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ProjectiveCycle
+ProjectiveCycle.lean:12:39: warning: unused variable `ha`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'SevenHomoclinic.proj_path_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.proj_vector_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ProjectiveTrajectory
+ProjectiveTrajectory.lean:25:8: warning: unused variable `q`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'SevenHomoclinic.cycle_projective_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.cycle_projective_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.divergence_projective_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD SetupPeriodic
+'SevenHomoclinic.setup_u_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.setup_global_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.setup_periodic_nonconstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD DampingIntegral
+DampingIntegral.lean:63:40: warning: unused variable `ha`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+DampingIntegral.lean:63:51: warning: unused variable `hb`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'SevenHomoclinic.cycle_gamma_integral_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.cycle_damping_divergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.setup_damping_divergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD PrimitiveCycle
+'SevenHomoclinic.cycle_intersection_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.cycle_primitive_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ProjectiveTurns
+'SevenHomoclinic.cycle_turn_injective_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.cycle_turn_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ProjectiveArcs
+'SevenHomoclinic.cycle_gap_deriv_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.cycle_ascending_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.cycle_descending_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.cycle_consecutive_turns' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ArcNestingLocal
+'SevenHomoclinic.ascending_arc_nesting_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.descending_arc_nesting_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.last_earlier_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD TwoTurns
+'SevenHomoclinic.cycle_exactly_two_turns' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD CenteredCycle
+'SevenHomoclinic.cycle_shift_nonconstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.cycle_centered_at_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD HorizontalVelocity
+'SevenHomoclinic.cycle_P_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.cycle_P_zero_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.unique_upcross_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Kappa
+Kappa.lean:45:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Kappa.lean:98:144: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'SevenHomoclinic.kappa_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.kappaPrime_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.kappa_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.kappaPrime_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD RotationCorrection
+'SevenHomoclinic.corrected_parameter_det_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.corrected_parameter_det_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ParamReturnSetup
+'SevenHomoclinic.par_flow_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.par_time_shift_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD NeutralRotation
+'SevenHomoclinic.setup_shiftpath_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.setup_corrected_forcing_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.setup_shifted_det_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.neutral_parameter_forcing_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ParamDetDerivative
+'SevenHomoclinic.parameter_exact_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.parameter_lip_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.parameter_det_derivative_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ParamDetError
+'SevenHomoclinic.setup_base_location_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.setup_param_det_transport_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ParamSectionDet
+ParamSectionDet.lean:64:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'SevenHomoclinic.par_det_section_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ParamReturnMultiplier
+ParamReturnMultiplier.lean:32:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'SevenHomoclinic.setup_parameter_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.neutral_parameter_multiplier_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD LocalFold
+'SevenHomoclinic.totalDisp_contAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.signed_zero_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.signed_zero_derivative_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD RightPersistence
+'SevenHomoclinic.right_persistence_of_no_bad_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD RightEndpoint
+'SevenHomoclinic.normalized_existence_of_no_bad_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD PrimitiveIntegral
+'SevenHomoclinic.primitive_period_divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.shifted_cycle_integral_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD PlanarCycleArches
+'SevenHomoclinic.cycle_arches_from_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.arch_Xi_strict_increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.arch_Xi_strict_decreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD MonotoneGraph
+'SevenHomoclinic.IncreasingGraph.time_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.IncreasingGraph.time_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.graph_order_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD CycleGraphs
+'SevenHomoclinic.cycle_vgraph_ranges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.cycle_hgraph_ranges' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD GraphGeometry
+'SevenHomoclinic.left_graph_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.right_graph_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.nested_vgraphs' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD NestedHGraphs
+'SevenHomoclinic.arch_xi_global_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.nested_x_extrema' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.nested_hgraphs' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD GraphSubstitution
+'SevenHomoclinic.ratio_contAt_of_simple_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.graph_substitution' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ShiftedCycle
+'SevenHomoclinic.primitive_shifted_integral_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.inner_shifted_positive_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD CycleCuts
+'SevenHomoclinic.cycle_cut_arcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.cycle_cut_right_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.cycle_cut_left_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD CycleCentralIntegrals
+'SevenHomoclinic.cut_upper_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.cut_lower_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD CycleRightIntegral
+'SevenHomoclinic.right_cut_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.cut_right_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.right_kernel_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD NestedIntegrals
+'SevenHomoclinic.central_damping_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.positive_graph_damping_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD CentralComparison
+'SevenHomoclinic.upper_kernel_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.lower_kernel_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.nested_speed_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD ZhangComparison
+'SevenHomoclinic.nested_damping_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD CycleSection
+CycleSection.lean:79:27: warning: unused variable `hA`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'SevenHomoclinic.cycle_section_right_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.cycle_section_state_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD SectionNest
+'SevenHomoclinic.nested_section_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD PrimitiveTrace
+'SevenHomoclinic.primitive_damping_divergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.setup_trace_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD SevenClosure
+'SevenHomoclinic.no_bad_pair_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.normalized_existence_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.seven_networks_homoclinic_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD OriginalNetwork
+'SevenHomoclinic.network_stoichiometry_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.network_q_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.physical_saddle_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.original_seven_networks_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD PhysicalBifurcation
+'SevenHomoclinic.physical_cycle_iff_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.normalized_homoclinic_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.original_seven_homoclinic_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD PhysicalSaddleAudit
+PhysicalSaddleAudit.lean:21:8: warning: '(try funext z)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+PhysicalSaddleAudit.lean:21:27: warning: '(try simp only [id_eq])' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+PhysicalSaddleAudit.lean:21:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PhysicalSaddleAudit.lean:21:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+PhysicalSaddleAudit.lean:21:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'SevenHomoclinic.physical_partial_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.saddle_characteristic_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD Final
+'SevenHomoclinic.remark34f' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD AuditFinal
+'SevenHomoclinic.network_stoichiometry_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.network_q_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.physical_partial_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.saddle_characteristic_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.setup_return_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.neutral_parameter_multiplier_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.nested_damping_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.nested_section_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.no_bad_pair_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.hopf_start_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.saddle_termination_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.normalized_existence_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.seven_networks_homoclinic_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.original_seven_networks_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.physical_cycle_iff_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.normalized_homoclinic_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.original_seven_homoclinic_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SevenHomoclinic.remark34f' depends on axioms: [propext, Classical.choice, Quot.sound]
+SevenHomoclinic.remark34f (n : Fin 7) :
+  ∃ h,
+    1 < h ∧
+      h ≤ (√(3 * SevenHomoclinic.nq n) + √(3 * SevenHomoclinic.nq n - 1)) ^ 2 ∧
+        (∀ (h' : ℝ),
+            1 < h' →
+              h' < h →
+                SevenHomoclinic.physicalCycle (SevenHomoclinic.nr n) (SevenHomoclinic.ns n) (SevenHomoclinic.nc n) h'
+                  (SevenHomoclinic.nq n)) ∧
+          ¬SevenHomoclinic.physicalCycle (SevenHomoclinic.nr n) (SevenHomoclinic.ns n) (SevenHomoclinic.nc n) h
+                (SevenHomoclinic.nq n) ∧
+            let k1 := 2 * SevenHomoclinic.nr n * h / (3 * SevenHomoclinic.nq n);
+            let k4 := 1 / (3 * SevenHomoclinic.ns n * h);
+            let sx := SevenHomoclinic.Sx (3 * SevenHomoclinic.nq n / 2) / SevenHomoclinic.nr n;
+            let sy := 3 * h * SevenHomoclinic.Sy (3 * SevenHomoclinic.nq n / 2);
+            0 < k1 ∧
+              0 < k4 ∧
+                0 < sx ∧
+                  0 < sy ∧
+                    SevenHomoclinic.physF (SevenHomoclinic.nc n) k1 1 k4 sx sy = 0 ∧
+                      SevenHomoclinic.physG (SevenHomoclinic.nr n) (SevenHomoclinic.ns n) 1 1 k4 sx sy = 0 ∧
+                        SevenHomoclinic.physJacTrace (SevenHomoclinic.nr n) (SevenHomoclinic.ns n) k1 1 1 k4 sx sy < 0 ∧
+                          SevenHomoclinic.physJacDet (SevenHomoclinic.nr n) (SevenHomoclinic.ns n)
+                                (SevenHomoclinic.nc n) k1 1 1 k4 sx sy <
+                              0 ∧
+                            Nonempty
+                              (SevenHomoclinic.PositiveHomoclinic (SevenHomoclinic.physF (SevenHomoclinic.nc n) k1 1 k4)
+                                (SevenHomoclinic.physG (SevenHomoclinic.nr n) (SevenHomoclinic.ns n) 1 1 k4) sx sy)
+PASS: all staged source modules independently compiled from clean build, final theorem audited.

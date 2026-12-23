@@ -20,3 +20,7 @@ python3 verify_global_rotation.py
 ```
 
 To rebuild the PDF, run `pdflatex -interaction=nonstopmode -halt-on-error seven_networks_homoclinic_global.tex` twice. The four included LaTeX sections must remain next to the main source.
+
+## Lean formalization
+
+The [Lean project](lean/README.md) formalizes the original Remark 34(f) existence question for all seven networks, including a positive saddle homoclinic orbit at a periodic-family endpoint. This does not yet formalize the manuscript's stronger uniqueness, transversality, and full classification claims. See the exact theorem in [Final.lean](lean/Final.lean) and the [reproduction audit](lean/verify-clean.log).
